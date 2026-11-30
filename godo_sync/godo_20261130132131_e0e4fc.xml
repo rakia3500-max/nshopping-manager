@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+<goods_data idx="1">
+<goodsNo>1000001652</goodsNo>
+<goodsNmFl>d</goodsNmFl>
+<goodsNm>DJI D-RTK 3 릴레이 고정 배치 버전 독3 전용 RTK 중계기 (매트리스 4D 호환)</goodsNm>
+<goodsDisplayFl>n</goodsDisplayFl>
+<goodsDisplayMobileFl>n</goodsDisplayMobileFl>
+<goodsSellFl>y</goodsSellFl>
+<goodsSellMobileFl>y</goodsSellMobileFl>
+<scmNo>1</scmNo>
+<cateCd>002</cateCd>
+<allCateCd>002|002019|002019008|002019008003|002019018</allCateCd>
+<goodsState>n</goodsState>
+<goodsPermission>all</goodsPermission>
+<taxFreeFl>t</taxFreeFl>
+<taxPercent>10.0</taxPercent>
+<stockFl>n</stockFl>
+<soldOutFl>n</soldOutFl>
+<imageStorage>url</imageStorage>
+<restockFl>y</restockFl>
+<mileageFl>g</mileageFl>
+<goodsDiscountFl>n</goodsDiscountFl>
+<payLimitFl>n</payLimitFl>
+<optionFl>n</optionFl>
+<optionTextFl>n</optionTextFl>
+<addGoodsFl>n</addGoodsFl>
+<deliverySno>2</deliverySno>
+<relationFl>n</relationFl>
+<imgDetailViewFl>y</imgDetailViewFl>
+<externalVideoFl>n</externalVideoFl>
+<detailInfoDelivery>002001</detailInfoDelivery>
+<detailInfoAS>003002</detailInfoAS>
+<detailInfoRefund>0</detailInfoRefund>
+<detailInfoExchange>005001</detailInfoExchange>
+<goodsPrice>3000000.00</goodsPrice>
+<mileageGoods>2</mileageGoods><mileageGoodsUnit>percent</mileageGoodsUnit>
+<imageUpdate>N</imageUpdate>
+<goodsDescription><![CDATA[<script data-bdinfo="v1">(function(){function run(){var L=document.querySelector('.item_detail_list');if(!L||L.querySelector('dl[data-bdinfo]'))return;var ref=null,model=null;L.querySelectorAll('dl').forEach(function(d){var t=d.querySelector('dt');if(!t)return;var s=t.textContent.trim();if(s==='배송비')ref=d;if(s==='모델명'&&!d.getAttribute('data-bdq'))model=d;});if(model)model.style.display='none';var rows='<dt>제조사</dt><dd>DJI (공식 수입상품)</dd>|<dt>구매서류</dt><dd>공공기관 · 학교 · 기업체 납품서류 가능</dd>|<dt>기술지원</dt><dd>드론박스 A/S센터 및 DJI공식센터 가능</dd>|<dt>구매시 방문 납품</dt><dd>초기세팅 및 사용법 교육</dd>|<dt>고객센터</dt><dd>드론박스 0507-1337-7089</dd>'.split('|');var after=ref;rows.forEach(function(r){var d=document.createElement('dl');d.setAttribute('data-bdinfo','1');d.innerHTML=r;if(after&&after.parentNode){after.parentNode.insertBefore(d,after.nextSibling);after=d;}else{L.appendChild(d);}});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();</script>
+<!-- bd-relay-fixed v1 -->
+<div style='max-width:860px; margin:0 auto; font-family:inherit; color:#191F28;'>
+<img src='https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261130/0b7c0444eadebfed24339342f727cfad.png' alt='DJI D-RTK 3 릴레이 고정 배치 버전 PoE 모듈 일체형 고정 설치 모습' style='display:block; width:100%; max-width:600px; margin:0 auto 24px;'>
+<h2 style='font-size:26px; font-weight:800; margin:0 0 14px; line-height:1.35;'>DJI D-RTK 3 릴레이 고정 배치 버전<br><span style='font-size:18px; font-weight:600; color:#4E5968;'>Dock 3 옆 높은 곳에 붙여 두는 영상 전송 중계기</span></h2>
+<p style='font-size:15px; line-height:1.7; color:#333D4B; margin:0 0 10px;'>Dock 3에서 뜬 기체가 건물이나 산 뒤로 넘어가면 영상과 조종 신호가 약해집니다. D-RTK 3 릴레이 고정 배치 버전은 옥상이나 통신탑처럼 높은 곳에 고정해 두고 기체와 Dock 3 사이 신호를 이어 주는 중계기입니다.</p>
+<p style='font-size:15px; line-height:1.7; color:#333D4B; margin:0 0 10px;'>전원은 Dock 3의 PoE 출력에서 이더넷 케이블 한 줄로 받고, IP67 방수·방진에 -30°C까지 작동해 사계절 상시 설치용으로 만들어졌습니다. 들고 다니는 D-RTK 3 다기능 스테이션과 달리 중계기 모드만 지원합니다.</p>
+<h3 style='font-size:20px; font-weight:700; margin:36px 0 12px; color:#191F28;'>주요 스펙</h3>
+<table style='border-collapse:collapse; width:100%;'>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>상품 종류</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>RTK 중계기 (DJI Dock 3 고정 설치용) · 중계기 모드 전용</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>호환 기종</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>DJI Dock 3, DJI Matrice 4D 시리즈 (매트리스 4D · 4TD)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>영상 전송</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>O4 Enterprise · 2.4 GHz / 5.2 GHz / 5.8 GHz (국가별 허용 주파수 다름)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>최대 전송 거리 (기체 ↔ 중계기)</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>FCC 25 km · SRRC 12 km · CE 10 km (장애물·간섭이 없을 때)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>중계기 ↔ Dock 3 거리</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>1 km 이내 권장, 최대 3 km (FCC·SRRC 기준)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>전원</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>Dock 3 PoE 출력 포트 또는 외부 PoE 전원 (IEEE 802.3bt Type 4 등)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>소비 전력</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>14.5 W (난방 없이) · Type 4 PoE 연결 시 난방 포함 최대 36.5 W</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>이더넷 케이블</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>Cat 6 꼬임쌍 케이블, 100 m 이하</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>내장 배터리</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>LiPo 6500 mAh · 46.8 Wh (PoE가 끊기면 최대 2시간 작동)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>작동 온도</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>-30°C ~ 55°C</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>보호 등급</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>IP67 (전용 PoE 커넥터·케이블 설치 시, 고무 씰만 쓰면 IPX5)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>크기 · 무게</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>163 × 344 mm · 약 2.24 kg</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>GNSS</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>GPS L1C/A·L2C·L5, BDS B1I·B2I·B3I·B1C·B2a·B2b, Galileo E1·E5a·E5b·E6, GLONASS L1·L2, QZSS L1C/A·L2C·L5, L 밴드</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>안테나</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>OcuSync 4 지향성 안테나 4개 (2T4R)</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%;'>최대 작동 고도</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>6000 m</td></tr>
+</table>
+<p style='font-size:13px; color:#8B95A1; margin:8px 0 0;'>스펙 출처: DJI 엔터프라이즈 D-RTK 3 사양 페이지(릴레이 고정 배치 버전 값). 전송 거리는 장애물·간섭이 없을 때 기준입니다.</p>
+<div itemscope itemtype='https://schema.org/Article'>
+<h3 itemprop='headline' style='font-size:20px; font-weight:700; margin:36px 0 12px; color:#191F28;'>다기능 스테이션과 무엇이 다른가요</h3>
+<div itemprop='articleBody'><table style='border-collapse:collapse; width:100%;'>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>항목</th><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:37%;'>릴레이 고정 배치 버전</th><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:37%;'>D-RTK 3 다기능 스테이션</th></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>지원 모드</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>중계기 모드 전용</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>중계기 · 베이스 스테이션 · 로버 스테이션</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>주 용도</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>DJI Dock 3 고정 설치 (옥상·통신탑)</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>현장에 들고 다니며 측량·중계</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>전원</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>PoE (Dock 3 PoE 출력 또는 외부 PoE)</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>내장 배터리 · USB-C PD 충전기</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>이더넷</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>지원 (Cat 6, 100 m 이하)</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>지원 안 함</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>작동 온도</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>-30°C ~ 55°C</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>-20°C ~ 55°C</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>크기 · 무게</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>163 × 344 mm · 약 2.24 kg</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>163 × 89 mm · 약 1.26 kg</td></tr>
+<tr><th style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left; background:#F7F8FA; width:34%; width:26%;'>단독 사용 (Dock 없이)</th><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>현재 지원 안 함</td><td style='padding:10px 14px; border:1px solid #E3E6EB; font-size:15px; text-align:left;'>가능</td></tr>
+</table></div></div>
+<div itemscope itemtype='https://schema.org/Article'>
+<h3 itemprop='headline' style='font-size:20px; font-weight:700; margin:36px 0 12px; color:#191F28;'>이런 분께 맞습니다</h3>
+<div itemprop='articleBody' style='display:flex; flex-wrap:wrap; gap:12px;'>
+<div style='flex:1 1 260px; border:1px solid #E3E6EB; border-radius:10px; padding:16px 18px; background:#fff;'><p style='font-weight:700; font-size:16px; margin:0 0 6px;'>Dock 3 영상이 자주 끊기는 현장</p><p style='font-size:14px; line-height:1.65; color:#4E5968; margin:0;'>Dock 3 이륙 지점 주변 건물·산 때문에 기체 영상이 끊길 때, 높은 곳의 중계기가 신호를 이어 줍니다. DJI 공식 자료 기준 심한 간섭에서 3~5배, 가벼운 간섭에서 1~3배 성능이 좋아집니다.</p></div>
+<div style='flex:1 1 260px; border:1px solid #E3E6EB; border-radius:10px; padding:16px 18px; background:#fff;'><p style='font-weight:700; font-size:16px; margin:0 0 6px;'>넓은 구역을 도는 무인 순찰</p><p style='font-size:14px; line-height:1.65; color:#4E5968; margin:0;'>장애물·간섭이 없으면 기체와 중계기 사이 영상 전송을 최대 25 km(FCC)까지 넓힐 수 있어 넓은 시설·하천·해안 순찰에 맞습니다.</p></div>
+<div style='flex:1 1 260px; border:1px solid #E3E6EB; border-radius:10px; padding:16px 18px; background:#fff;'><p style='font-weight:700; font-size:16px; margin:0 0 6px;'>옥상·통신탑 상시 설치</p><p style='font-size:14px; line-height:1.65; color:#4E5968; margin:0;'>Dock 3 PoE 출력에서 바로 전원을 받고 IP67 방수·방진이라 옥상이나 통신탑 첫 플랫폼에 상시로 두는 구성에 맞습니다.</p></div>
+<div style='flex:1 1 260px; border:1px solid #E3E6EB; border-radius:10px; padding:16px 18px; background:#fff;'><p style='font-weight:700; font-size:16px; margin:0 0 6px;'>겨울이 혹독한 지역</p><p style='font-size:14px; line-height:1.65; color:#4E5968; margin:0;'>작동 온도가 -30°C까지 내려가고, Type 4 PoE에 연결하면 낮은 온도에서 켤 때 스스로 데웁니다.</p></div>
+<div style='flex:1 1 260px; border:1px solid #E3E6EB; border-radius:10px; padding:16px 18px; background:#fff;'><p style='font-weight:700; font-size:16px; margin:0 0 6px;'>공공기관 · 기업 드론 관제</p><p style='font-size:14px; line-height:1.65; color:#4E5968; margin:0;'>Dock 3와 매트리스 4D 시리즈로 무인 관제를 운영하는 기관에서 통신 사각지대를 줄이는 용도로 씁니다.</p></div>
+<div style='flex:1 1 260px; border:1px solid #E3E6EB; border-radius:10px; padding:16px 18px; background:#fff;'><p style='font-weight:700; font-size:16px; margin:0 0 6px;'>설치 전 현장 평가가 가능한 팀</p><p style='font-size:14px; line-height:1.65; color:#4E5968; margin:0;'>매트리스 4D 시리즈와 RC Plus 2로 DJI Pilot 2의 &#x27;릴레이 현장 평가&#x27;를 먼저 해 보고 설치 위치를 정할 수 있습니다.</p></div>
+</div></div>
+<div itemscope itemtype='https://schema.org/HowTo'>
+<h3 itemprop='name' style='font-size:20px; font-weight:700; margin:36px 0 12px; color:#191F28;'>설치 전에 확인할 순서</h3>
+<p itemprop='description' style='font-size:15px; line-height:1.7; color:#333D4B; margin:0 0 10px;'>DJI 사용자 매뉴얼의 시공 준비·설치 순서를 줄였습니다. 실제 설치는 매뉴얼 전체를 따라 주세요.</p>
+<div itemprop='step' itemscope itemtype='https://schema.org/HowToStep' style='display:flex; gap:12px; margin:0 0 12px;'><span style='flex:0 0 28px; height:28px; border-radius:50%; background:#191F28; color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center;'>1</span><div><p itemprop='name' style='font-weight:700; font-size:16px; margin:2px 0 4px;'>1단계 · 현장 평가</p><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>매트리스 4D 시리즈 기체와 DJI RC Plus 2 Enterprise로 DJI Pilot 2 앱의 &#x27;릴레이 현장 평가&#x27;를 실행합니다. 기체를 중계기 설치 예정 높이에 띄워 GNSS 신호와 영상 전송 품질을 자동으로 확인합니다.</p></div></div>
+<div itemprop='step' itemscope itemtype='https://schema.org/HowToStep' style='display:flex; gap:12px; margin:0 0 12px;'><span style='flex:0 0 28px; height:28px; border-radius:50%; background:#191F28; color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center;'>2</span><div><p itemprop='name' style='font-weight:700; font-size:16px; margin:2px 0 4px;'>2단계 · 설치 위치 고르기</p><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>Dock 근처 건물에서 가장 높은 곳이 좋습니다. Dock와 직선 1,000 m 미만, 서로 보이는 위치여야 하고, 금속 물체와 0.5 m 이상, 레이더·전파 방해 장비와 200 m 이상 떨어뜨립니다.</p></div></div>
+<div itemprop='step' itemscope itemtype='https://schema.org/HowToStep' style='display:flex; gap:12px; margin:0 0 12px;'><span style='flex:0 0 28px; height:28px; border-radius:50%; background:#191F28; color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center;'>3</span><div><p itemprop='name' style='font-weight:700; font-size:16px; margin:2px 0 4px;'>3단계 · 전원·케이블 준비</p><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>Cat 6 케이블로 연결하며 전원까지 100 m 미만이어야 합니다. Dock와 100 m 미만이면 Dock PoE 출력 포트에, 100 m 이상이면 외부 PoE 전원 어댑터에 연결합니다.</p></div></div>
+<div itemprop='step' itemscope itemtype='https://schema.org/HowToStep' style='display:flex; gap:12px; margin:0 0 12px;'><span style='flex:0 0 28px; height:28px; border-radius:50%; background:#191F28; color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center;'>4</span><div><p itemprop='name' style='font-weight:700; font-size:16px; margin:2px 0 4px;'>4단계 · 활성화·연동</p><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>처음 쓰기 전 USB-C PD 충전기(9~15 V)로 내장 배터리를 깨웁니다. Dock와 100 m 이내에서 스마트폰을 연결해 DJI Enterprise 앱으로 활성화·재시작 후 Dock 3와 연동합니다.</p></div></div>
+<div itemprop='step' itemscope itemtype='https://schema.org/HowToStep' style='display:flex; gap:12px; margin:0 0 12px;'><span style='flex:0 0 28px; height:28px; border-radius:50%; background:#191F28; color:#fff; font-weight:700; font-size:14px; line-height:28px; text-align:center;'>5</span><div><p itemprop='name' style='font-weight:700; font-size:16px; margin:2px 0 4px;'>5단계 · 고정·접지</p><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>드릴 구멍(확장 볼트) 또는 지지 브래킷에 풀림 방지 나사로 고정합니다. 접지 저항 10 Ω 미만으로 접지하고 피뢰침 보호 범위 안에 두어야 합니다.</p></div></div>
+<p style='font-size:14px; line-height:1.65; color:#4E5968; margin:6px 0 0; padding:12px 14px; background:#F7F8FA; border-radius:8px;'><b>설치하는 쪽에서 준비할 공구·자재 (매뉴얼 기준)</b><br>디지털 수평기, 해머 드릴(Φ10 mm), 망치, 렌치(10 mm), 접지 저항 측정기, M4 나사·너트, 파형 튜브·플러그, Cat 6 연선 케이블, 패스 스루 커넥터, 케이블 압착기, 페인트 마커, PoE 전원 어댑터(선택)</p>
+</div>
+<h3 style='font-size:20px; font-weight:700; margin:36px 0 12px; color:#191F28;'>자주 묻는 질문</h3>
+<div itemscope itemtype='https://schema.org/FAQPage'>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. D-RTK 3 다기능 스테이션과 무엇이 다른가요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. 릴레이 고정 배치 버전은 중계기 모드만 지원하며 주로 DJI Dock 3 고정 설치에 씁니다. 다기능 스테이션은 중계기·베이스 스테이션·로버 스테이션 모드를 모두 지원하고 여러 DJI 드론과 함께 들고 다니며 씁니다.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. 어떤 기종과 함께 쓰나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. DJI Dock 3와 매트리스 4D 시리즈(매트리스 4D·4TD) 드론과 함께 작동합니다.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. Dock 3 없이 따로 쓸 수 있나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. DJI 공식 안내 기준으로 현재는 단독 사용을 지원하지 않습니다. Dock 3와 연동해서 씁니다.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. 기체 몇 대까지 동시에 연결되나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. 한 대만 연결됩니다.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. 전원은 어떻게 연결하나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. Cat 6 이더넷 케이블로 Dock 3의 PoE 출력 포트에 바로 연결합니다(케이블 100 m 미만). 100 m를 넘으면 별도 PoE 전원 공급 장치(Type 4, 30 W 이상 권장)를 씁니다. PoE 모듈만 떼어 따로 쓸 수는 없습니다.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. 한국에서도 최대 거리로 쓸 수 있나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. 전송 거리는 주파수 규정에 따라 다릅니다. DJI 공식 수치는 장애물·간섭이 없을 때 FCC 25 km, SRRC 12 km, CE 10 km이며, 도심처럼 간섭이 강하면 약 1.5~5 km입니다. 이 기능은 5 GHz 대역을 쓸 수 있는 국가·지역에서만 사용할 수 있습니다.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. 설치는 누가 해야 하나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. DJI 매뉴얼은 현지 규정에 따라 인증된 기술자가 설치·유지 보수하도록 안내합니다. 2 m 이상 높은 곳 작업과 안전 전압 이상 작업은 자격을 갖춘 사람만 할 수 있고, 풍속 8 m/s를 넘는 날씨나 뇌우·강설 때는 설치하지 않습니다. 설치 위치나 Dock 3 구성이 맞는지 걱정되시면 구매 전에 상품 문의 게시판으로 남겨 주세요.</p></div></div>
+<div itemscope itemprop='mainEntity' itemtype='https://schema.org/Question' style='margin-bottom:16px;'><p itemprop='name' style='font-weight:700; font-size:16px; margin:0 0 6px;'>Q. A/S는 어디서 받나요?</p><div itemscope itemprop='acceptedAnswer' itemtype='https://schema.org/Answer'><p itemprop='text' style='font-size:15px; line-height:1.65; color:#333D4B; margin:0;'>A. DJI 정품이며 드론박스 A/S센터 또는 DJI 공식 서비스센터에서 받으실 수 있습니다.</p></div></div>
+</div>
+</div>]]></goodsDescription>
+<goodsDescriptionSameFl>y</goodsDescriptionSameFl>
+<goodsMustInfoData idx="1"><stepData idx="1"><infoTitle>고시 분류</infoTitle><infoValue>소형전자(전자기기)</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="2"><stepData idx="1"><infoTitle>품명 및 모델명</infoTitle><infoValue>DJI D-RTK 3 릴레이 고정 배치 버전 독3 전용 RTK 중계기 (매트리스 4D 호환)</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="3"><stepData idx="1"><infoTitle>KC 인증 필 유무</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="4"><stepData idx="1"><infoTitle>정격전압, 소비전력</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="5"><stepData idx="1"><infoTitle>출시년월</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="6"><stepData idx="1"><infoTitle>제조자(수입자)</infoTitle><infoValue>DJI</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="7"><stepData idx="1"><infoTitle>제조국</infoTitle><infoValue>중국</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="8"><stepData idx="1"><infoTitle>크기, 무게</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="9"><stepData idx="1"><infoTitle>주요 사양</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="10"><stepData idx="1"><infoTitle>품질보증기준</infoTitle><infoValue>제조사 품질보증 기준 및 소비자분쟁해결기준(공정거래위원회 고시)에 따름</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="11"><stepData idx="1"><infoTitle>A/S 책임자와 전화번호</infoTitle><infoValue>드론박스 070-7811-4422</infoValue></stepData></goodsMustInfoData>
+</goods_data>
+</data>
