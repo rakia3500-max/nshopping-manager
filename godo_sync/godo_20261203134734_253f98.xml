@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+<goods_data idx="1">
+<goodsNmFl>d</goodsNmFl>
+<goodsNm>DJI 매빅3 엔터프라이즈 저소음 프로펠러 Mavic 3 Enterprise Low-Noise Propellers</goodsNm>
+<goodsDisplayFl>n</goodsDisplayFl>
+<goodsDisplayMobileFl>n</goodsDisplayMobileFl>
+<goodsSellFl>y</goodsSellFl>
+<goodsSellMobileFl>y</goodsSellMobileFl>
+<scmNo>1</scmNo>
+<cateCd>002</cateCd>
+<allCateCd>002|002019|002019001|002019001022</allCateCd>
+<goodsState>n</goodsState>
+<goodsPermission>all</goodsPermission>
+<taxFreeFl>t</taxFreeFl>
+<taxPercent>10.0</taxPercent>
+<stockFl>n</stockFl>
+<soldOutFl>n</soldOutFl>
+<imageStorage>url</imageStorage>
+<restockFl>y</restockFl>
+<mileageFl>g</mileageFl>
+<goodsDiscountFl>n</goodsDiscountFl>
+<payLimitFl>n</payLimitFl>
+<optionFl>n</optionFl>
+<optionTextFl>n</optionTextFl>
+<addGoodsFl>n</addGoodsFl>
+<deliverySno>2</deliverySno>
+<relationFl>n</relationFl>
+<imgDetailViewFl>y</imgDetailViewFl>
+<externalVideoFl>n</externalVideoFl>
+<detailInfoDelivery>002001</detailInfoDelivery>
+<detailInfoAS>003002</detailInfoAS>
+<detailInfoRefund>0</detailInfoRefund>
+<detailInfoExchange>005001</detailInfoExchange>
+<imageUpdate>Y</imageUpdate>
+<magnifyImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/49414cd466de4f1053d5910ca30afe73.jpg</magnifyImageData>
+<magnifyImageData idx="2">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/93ce37abc8431e531c1c440bff3b0d24.jpg</magnifyImageData>
+<magnifyImageData idx="3">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/64074a62ae18ef1c432b4eacf716ffa9.jpg</magnifyImageData>
+<magnifyImageData idx="4">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/7eb6dbf8dc9de7c777a971f83d70fd63.jpg</magnifyImageData>
+<magnifyImageData idx="5">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/2c072634ef63205432e2742c4ae840d9.jpg</magnifyImageData>
+<magnifyImageData idx="6">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/dffd02e7e419a29bdde35e40a1fdbd93.jpg</magnifyImageData>
+<detailImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/49414cd466de4f1053d5910ca30afe73.jpg</detailImageData>
+<detailImageData idx="2">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/93ce37abc8431e531c1c440bff3b0d24.jpg</detailImageData>
+<detailImageData idx="3">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/64074a62ae18ef1c432b4eacf716ffa9.jpg</detailImageData>
+<detailImageData idx="4">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/7eb6dbf8dc9de7c777a971f83d70fd63.jpg</detailImageData>
+<detailImageData idx="5">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/2c072634ef63205432e2742c4ae840d9.jpg</detailImageData>
+<detailImageData idx="6">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/dffd02e7e419a29bdde35e40a1fdbd93.jpg</detailImageData>
+<listImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/49414cd466de4f1053d5910ca30afe73.jpg</listImageData>
+<mainImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/49414cd466de4f1053d5910ca30afe73.jpg</mainImageData>
+<goodsPrice>32900</goodsPrice>
+<fixedPrice>0</fixedPrice>
+<goodsDescription><![CDATA[<script data-bd="cpanel">(function(){
+var D={"intro": "매빅 3 엔터프라이즈 시리즈 기체에 다는 DJI 저소음 프로펠러입니다. 1개를 주문하면 1쌍(2개)이 옵니다.", "chips": ["매빅 3 엔터프라이즈 시리즈용", "1개 = 1쌍 (2개)", "지름×피치 21.8×14.7 cm", "1개 8.4 g", "기체 1대 = 2개 주문"], "badges": [{"text": "DJI 정품"}, {"text": "국내 A/S 접수"}, {"text": "기관·기업 납품서류 발급"}], "box": [], "ship": ""};
+var S_INTRO="font-size:13.5px;color:#333D4B;line-height:1.65;margin:0 0 8px;",
+S_CHIPS="display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;",
+S_CHIP="font-size:12px;background:#F2F4F6;color:#333D4B;border-radius:999px;padding:4px 10px;line-height:1.4;",
+S_BADGES="display:flex;flex-wrap:wrap;gap:5px;margin:0 0 10px;",
+S_BADGE="font-size:11.5px;border:1px solid #D6E4FF;color:#1B64DA;background:#F2F6FF;border-radius:6px;padding:3px 8px;font-weight:600;line-height:1.4;text-decoration:none;white-space:nowrap;",
+S_FOLD="font-size:13px;color:#4E5968;border:1px dashed #D1D6DB;border-radius:8px;padding:9px 12px;margin:10px 0 4px;cursor:pointer;line-height:1.6;",
+S_FOLD_B="color:#191F28;font-weight:700;";
+function el(tag,html){var d=document.createElement(tag);if(html!=null)d.innerHTML=html;return d;}
+function introHtml(){var chips=D.chips.map(function(c){return '<span style="'+S_CHIP+'">'+c+'</span>';}).join('');
+return '<p data-bdc="intro" style="'+S_INTRO+'">'+D.intro+'</p><div data-bdc="chips" style="'+S_CHIPS+'">'+chips+'</div>';}
+function badgesHtml(){return '<div data-bdc="badges" style="'+S_BADGES+'">'+D.badges.map(function(b){return b.href?'<a href="'+b.href+'" style="'+S_BADGE+'">'+b.text+'</a>':'<span style="'+S_BADGE+'">'+b.text+'</span>';}).join('')+'</div>';}
+S_LI="font-size:12.5px;color:#4E5968;line-height:1.5;padding:2px 0 2px 11px;text-indent:-11px;break-inside:avoid;margin:0;",
+S_UL="display:none;margin:8px 0 0;padding:0;list-style:none;columns:2;column-gap:20px;";
+function foldHtml(){var items=D.box.map(function(b){return '<li style="'+S_LI+'">· '+b+'</li>';}).join('');
+return '<div data-bdc="fold" style="'+S_FOLD+'"><span style="'+S_FOLD_B+'">구성품 보기 ▾</span><span style="color:#8B95A1;font-size:12px;"> &nbsp;'+D.box.length+'개</span><ul data-bdc="foldbody" style="'+S_UL+'">'+items+(D.ship?'<li style="'+S_LI+'color:#8B95A1;">'+D.ship+'</li>':'')+'</ul></div>';}
+function bindFold(f){if(f.getAttribute('data-bound'))return;f.setAttribute('data-bound','1');f.onclick=function(){var b=f.querySelector('[data-bdc="foldbody"]'),t=f.querySelector('span');var open=b.style.display!=='none';b.style.display=open?'none':'block';t.textContent=open?'구성품 보기 ▾':'구성품 접기 ▴';};}
+var S_ROW=";clear:both;float:left;width:100%;box-sizing:border-box;";
+function css(){if(document.querySelector('style[data-bdc="css"]'))return;var s=document.createElement('style');s.setAttribute('data-bdc','css');
+s.textContent='.item_detail_tit, .item_detail_tit *{word-break:keep-all !important;overflow-wrap:normal !important;} .item_detail_list > dl{padding-top:3px !important;} .item_detail_list dt{width:100px !important;} .item_detail_list dd{width:400px !important;} .item_detail_list > dl > dt,.item_detail_list > dl > dd{line-height:20px !important;} .item_detail_list .item_delivery dd .delivery-detail{line-height:20px;} .item_detail_list [data-bdc="fold"]{margin:4px 0 0 !important;padding:6px 12px !important;}';document.head.appendChild(s);}
+function pc(){var list=document.querySelector('.item_detail_list');if(!list)return;css();
+if(!list.querySelector('[data-bdc="intro"]')){var w=el('div',introHtml()+badgesHtml());w.setAttribute('data-bdc','top');w.style.cssText+=S_ROW;list.insertBefore(w,list.firstChild);}
+var dv=list.querySelector('.item_delivery');
+if(D.box&&D.box.length&&!list.querySelector('[data-bdc="fold"]')){var f=el('div',foldHtml()).firstChild;f.style.cssText+=S_ROW;if(dv&&dv.nextSibling)dv.parentNode.insertBefore(f,dv.nextSibling);else list.appendChild(f);}
+var fd=list.querySelector('[data-bdc="fold"]');if(fd)bindFold(fd);}
+function mo(){var top=document.querySelector('.detail_info_top');if(!top)return;
+var pb=top.querySelector('.price_box');
+if(pb&&!top.querySelector('[data-bdc="intro"]')){var w=el('div',introHtml()+badgesHtml());w.setAttribute('data-bdc','top');w.style.cssText='padding:8px 0 4px;';var sub=pb.querySelector('.detail_sub_info');if(sub)pb.insertBefore(w,sub);else pb.appendChild(w);}
+var sub2=document.querySelector('.detail_sub_info');
+if(D.box&&D.box.length&&sub2&&!document.querySelector('[data-bdc="fold"]')){var f=el('div',foldHtml()).firstChild;sub2.parentNode.insertBefore(f,sub2.nextSibling);}
+var fd=document.querySelector('[data-bdc="fold"]');if(fd)bindFold(fd);}
+function fix(){try{pc();}catch(e){}try{mo();}catch(e){}}
+function start(){fix();try{new MutationObserver(function(){fix();}).observe(document.body,{childList:true,subtree:true});}catch(e){}
+var n=0,t=setInterval(function(){fix();if(++n>40)clearInterval(t);},500);}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',start);}else{start();}
+})();</script>
+<!-- db-m3e-lownoise v1 -->
+<div style="max-width:860px;margin:0 auto;padding:0 16px;font-size:15px;line-height:1.7;color:#222;word-break:keep-all">
+<p style="margin:24px 0 4px;color:#2F7DF6;font-weight:bold;text-align:center">Mavic 3 Enterprise Series Low-Noise Propellers</p>
+<h2 style="margin:0 0 20px;font-size:25px;text-align:center">DJI 매빅3 엔터프라이즈 시리즈 저소음 프로펠러</h2>
+<img src="사진/상세_1.jpg" alt="DJI 매빅3 엔터프라이즈 시리즈 저소음 프로펠러 (Mavic 3 Enterprise Low-Noise Propellers)" style="width:100%;max-width:800px;height:auto;display:block;margin:0 auto 28px">
+<h3 style="font-size:20px;margin:0 0 10px">DJI 공식 제품 정보</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:0 0 6px">
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left;width:28%">개요</th><td style="padding:10px 12px;border:1px solid #e3e7ee">각 프로펠러 블레이드는 정교한 다이내믹 밸런스 테스트를 거쳐 소음 감소를 이뤄냈습니다. 사고 발생 시, 사람 또는 다른 물체에 손상을 줄일 수 있도록 새로운 안전 디자인을 채택했습니다.</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">유의</th><td style="padding:10px 12px;border:1px solid #e3e7ee">1. 반드시 사용자 매뉴얼에 따라 프로펠러를 올바르게 장착해야 합니다.<br>2. 손상된 프로펠러는 최대한 빨리 바로 교체해야 합니다.</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">구성품</th><td style="padding:10px 12px;border:1px solid #e3e7ee">DJI Mavic 3 Enterprise 시리즈 저소음 프로펠러 (1쌍) × 1</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">사양</th><td style="padding:10px 12px;border:1px solid #e3e7ee">크기: 지름×나사 피치: 21.8×14.7 cm<br>무게 (1개당): 8.4 g</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">호환 제품</th><td style="padding:10px 12px;border:1px solid #e3e7ee">DJI Mavic 3 Enterprise 시리즈</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">바코드 (EAN)</th><td style="padding:10px 12px;border:1px solid #e3e7ee">6941565971319</td></tr>
+</table>
+<div style='max-width:860px;margin:28px auto 0;padding:0 16px'><img src='https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/64074a62ae18ef1c432b4eacf716ffa9.jpg' alt='매빅3 엔터프라이즈 기체에 단 저소음 프로펠러' style='width:100%;max-width:800px;height:auto;display:block;margin:0 auto 16px'><img src='https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/7eb6dbf8dc9de7c777a971f83d70fd63.jpg' alt='접은 저소음 프로펠러 1쌍' style='width:100%;max-width:800px;height:auto;display:block;margin:0 auto 16px'><img src='https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/2c072634ef63205432e2742c4ae840d9.jpg' alt='저소음 프로펠러 옆모습' style='width:100%;max-width:800px;height:auto;display:block;margin:0 auto 16px'><img src='https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261203/dffd02e7e419a29bdde35e40a1fdbd93.jpg' alt='저소음 프로펠러 1쌍 위에서 본 모습' style='width:100%;max-width:800px;height:auto;display:block;margin:0 auto 16px'></div>
+<h3 style="font-size:20px;margin:32px 0 10px">기본형과 저소음형, 무엇이 다른가요</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:0 0 6px">
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa"></th><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa">기본 프로펠러</th><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa">저소음 프로펠러 (이 상품)</th></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">지름×나사 피치</th><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center">23.9×13.5 cm</td><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center;font-weight:bold">21.8×14.7 cm</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">1개 무게</th><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center">8.5 g</td><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center;font-weight:bold">8.4 g</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">한 상품의 수량</th><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center">1쌍 (2개)</td><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center;font-weight:bold">1쌍 (2개)</td></tr>
+<tr><th style="padding:10px 12px;border:1px solid #e3e7ee;background:#f4f6fa;text-align:left">DJI가 밝힌 최대 비행시간 (무풍)</th><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center">45분<br><span style="font-size:12px;color:#777">Mavic 3 시리즈 인텔리전트 플라이트 배터리 사용</span></td><td style="padding:10px 12px;border:1px solid #e3e7ee;text-align:center;font-weight:bold">36분<br><span style="font-size:12px;color:#777;font-weight:normal">Mavic 3 Enterprise 시리즈 배터리(EU C1 버전) 사용</span></td></tr>
+</table>
+<p style="margin:6px 0 0;font-size:13px;color:#777">※ 두 비행시간은 배터리 종류도 서로 다른 조건에서 DJI가 측정한 값입니다. 프로펠러만 바꿨을 때의 값은 DJI 사양표에 없습니다.</p>
+<h3 style="font-size:20px;margin:32px 0 10px">구매 전에 많이 묻는 것</h3>
+<div itemscope itemtype="https://schema.org/FAQPage">
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:12px 14px;margin:0 0 8px;background:#f7f9fc;border-radius:10px"><p itemprop="name" style="margin:0 0 4px;font-weight:bold">매빅3 프로·클래식에 쓰는 저소음 프로펠러와 같은 건가요?</p><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" style="margin:0;color:#555">다른 상품입니다. 이 프로펠러는 매빅3 엔터프라이즈 시리즈 기체용이고, 일반 매빅3용 저소음 프로펠러는 별도 상품으로 나옵니다.</p></div></div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:12px 14px;margin:0 0 8px;background:#f7f9fc;border-radius:10px"><p itemprop="name" style="margin:0 0 4px;font-weight:bold">3E·3T 말고 다른 기체에도 맞나요?</p><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" style="margin:0;color:#555">DJI는 호환 제품을 'DJI Mavic 3 Enterprise 시리즈'로 적고 있으며, 매빅3 엔터프라이즈 사양표에 Mavic 3E·3T·3TA 사용 값이 실려 있습니다. Mavic 3M(멀티스펙트럴)용으로 찾으신다면 주문 전에 문의해 주세요.</p></div></div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:12px 14px;margin:0 0 8px;background:#f7f9fc;border-radius:10px"><p itemprop="name" style="margin:0 0 4px;font-weight:bold">기체 한 대에 몇 개를 사야 하나요?</p><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" style="margin:0;color:#555">이 상품 1개에는 프로펠러 2개(1쌍)가 들어 있습니다. 모터 4개를 모두 바꾸려면 2개를 주문하시면 됩니다.</p></div></div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:12px 14px;margin:0 0 8px;background:#f7f9fc;border-radius:10px"><p itemprop="name" style="margin:0 0 4px;font-weight:bold">기본 프로펠러보다 무엇이 좋아지나요?</p><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" style="margin:0;color:#555">DJI 설명으로는 블레이드마다 다이내믹 밸런스 테스트를 거쳐 소음을 줄였고, 사고 때 사람이나 물체가 덜 다치도록 안전 디자인을 바꿨습니다. 규격은 지름이 더 작은 21.8×14.7 cm입니다.</p></div></div>
+<div itemscope itemprop="mainEntity" itemtype="https://schema.org/Question" style="padding:12px 14px;margin:0 0 8px;background:#f7f9fc;border-radius:10px"><p itemprop="name" style="margin:0 0 4px;font-weight:bold">프로펠러가 깨지면 수리가 되나요?</p><div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text" style="margin:0;color:#555">프로펠러는 소모품이라 수리하지 않고 새것으로 바꿉니다. DJI도 손상된 프로펠러는 최대한 빨리 교체하라고 안내합니다.</p></div></div>
+</div>
+</div>
+]]></goodsDescription>
+<goodsDescriptionSameFl>y</goodsDescriptionSameFl>
+<goodsSearchWord><![CDATA[매빅3 엔터프라이즈 저소음 프로펠러, 매빅3E 저소음 프로펠러, 매빅3E 프로펠러, 매빅3T 프로펠러, 매빅 3E, 매빅 3 엔터프라이즈, 매빅3엔터프라이즈, 매빅3 저소음, 저소음 프로펠러, 저소음프로펠러, Mavic 3 Enterprise Low-Noise Propellers, Mavic 3E, M3E, M3T]]></goodsSearchWord>
+<seoTagTitle><![CDATA[DJI 매빅3 엔터프라이즈 저소음 프로펠러 Mavic 3 Enterprise Low-Noise]]></seoTagTitle>
+<seoTagDescription><![CDATA[매빅3 엔터프라이즈(Mavic 3E·3T) 시리즈용 DJI 저소음 프로펠러 1쌍. 21.8×14.7 cm, 1개 8.4 g. DJI 정품만 판매하는 드론박스에서 호환 기체와 구성을 확인하세요.]]></seoTagDescription>
+<seoTagKeyword><![CDATA[매빅3 엔터프라이즈 저소음 프로펠러, 매빅3E 저소음 프로펠러, Mavic 3 Enterprise Low-Noise Propellers, 매빅3E 프로펠러, 매빅3T 프로펠러, M3E 프로펠러, DJI 저소음 프로펠러, 산업용 드론 프로펠러]]></seoTagKeyword>
+<seoTagAuthor><![CDATA[드론박스]]></seoTagAuthor>
+<seoTagFl><![CDATA[y]]></seoTagFl>
+<naverTag><![CDATA[매빅3E 저소음 프로펠러|매빅3E 프로펠러|매빅3T 프로펠러|매빅3T 저소음|M3E 프로펠러|M3T 프로펠러|저소음 프로펠러|매빅3 엔터 프로펠러|매빅3TA 프로펠러]]></naverTag>
+<naverFl><![CDATA[y]]></naverFl>
+<naverCategory><![CDATA[50006129]]></naverCategory>
+<brandCd><![CDATA[001]]></brandCd>
+<goodsModelNo><![CDATA[DJI Mavic 3 Enterprise Series Low-Noise Propellers]]></goodsModelNo>
+<goodsIconCd><![CDATA[icon0021]]></goodsIconCd>
+<makerNm><![CDATA[DJI]]></makerNm>
+<originNm><![CDATA[중국]]></originNm>
+</goods_data>
+</data>
