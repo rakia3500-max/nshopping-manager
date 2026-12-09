@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+<goods_data idx="1">
+<goodsNo>1000001687</goodsNo>
+<goodsNmFl>d</goodsNmFl>
+<goodsNm>DJI 오즈모360 II 완벽 준비 콤보 Osmo 360 II 셀피 스틱 렌즈 교체 키트 8K 카메라</goodsNm>
+<goodsDisplayFl>n</goodsDisplayFl>
+<goodsDisplayMobileFl>n</goodsDisplayMobileFl>
+<goodsSellFl>y</goodsSellFl>
+<goodsSellMobileFl>y</goodsSellMobileFl>
+<scmNo>1</scmNo>
+<cateCd>002</cateCd>
+<allCateCd>002|002019|002019006|002019006004</allCateCd>
+<goodsState>n</goodsState>
+<goodsPermission>all</goodsPermission>
+<taxFreeFl>t</taxFreeFl>
+<taxPercent>10.0</taxPercent>
+<stockFl>n</stockFl>
+<soldOutFl>n</soldOutFl>
+<imageStorage>url</imageStorage>
+<restockFl>y</restockFl>
+<mileageFl>c</mileageFl>
+<goodsDiscountFl>n</goodsDiscountFl>
+<payLimitFl>n</payLimitFl>
+<optionFl>n</optionFl>
+<optionTextFl>n</optionTextFl>
+<addGoodsFl>n</addGoodsFl>
+<deliverySno>2</deliverySno>
+<relationFl>n</relationFl>
+<imgDetailViewFl>y</imgDetailViewFl>
+<externalVideoFl>n</externalVideoFl>
+<detailInfoDelivery>002001</detailInfoDelivery>
+<detailInfoAS>003002</detailInfoAS>
+<detailInfoRefund>0</detailInfoRefund>
+<detailInfoExchange>005001</detailInfoExchange>
+<goodsPrice>920000.00</goodsPrice>
+<imageUpdate>N</imageUpdate>
+<goodsDescription><![CDATA[<script data-bdinfo="v1">(function(){function run(){var L=document.querySelector('.item_detail_list');if(!L||L.querySelector('dl[data-bdinfo]'))return;var ref=null,model=null;L.querySelectorAll('dl').forEach(function(d){var t=d.querySelector('dt');if(!t)return;var s=t.textContent.trim();if(s==='배송비')ref=d;if(s==='모델명'&&!d.getAttribute('data-bdq'))model=d;});if(model)model.style.display='none';var rows='<dt>제조사</dt><dd>DJI (공식 수입상품)</dd>|<dt>구매서류</dt><dd>공공기관 · 학교 · 기업체 납품서류 가능</dd>|<dt>기술지원</dt><dd>드론박스 A/S센터 및 DJI공식센터 가능</dd>|<dt>고객상담</dt><dd>드론박스 0507-1337-7089</dd>'.split('|');var after=ref;rows.forEach(function(r){var d=document.createElement('dl');d.setAttribute('data-bdinfo','1');d.innerHTML=r;if(after&&after.parentNode){after.parentNode.insertBefore(d,after.nextSibling);after=d;}else{L.appendChild(d);}});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();</script>
+<!-- bd-osmo360ii-getset v1 드론박스 | 이미지 {{image_url_N}}의 N = 상세페이지 폴더 파일 번호(1~14) -->
+<style>
+.dgs-wrap{max-width:1000px;margin:0 auto;font-family:'Pretendard','Noto Sans KR',sans-serif;color:#222;line-height:1.65;word-break:keep-all}
+.dgs-wrap img{display:block;width:100%;height:auto;margin:0}
+.dgs-sec{padding:38px 28px;background:#fff}
+.dgs-sec.dgs-alt{background:#f3f4f6}
+.dgs-sec h2{font-size:24px;margin:0 0 12px;border-left:5px solid #ff6a00;padding-left:12px;line-height:1.35}
+.dgs-sec h3{font-size:18px;margin:20px 0 8px}
+.dgs-sec p{font-size:15px;margin:0 0 10px}
+.dgs-tbl{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0 6px}
+.dgs-tbl th,.dgs-tbl td{border:1px solid #d9dce1;padding:9px 11px;text-align:left;vertical-align:top}
+.dgs-tbl th{background:#eceef2;width:30%;font-weight:600}
+.dgs-tbl.dgs-cmp th{width:auto}
+.dgs-tbl .dgs-on{background:#fff3e8;font-weight:600}
+.dgs-note{font-size:13px;color:#666}
+.dgs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.dgs-item{border:1px solid #dde0e5;border-radius:8px;padding:16px;background:#fff}
+.dgs-item h3{font-size:16px;margin:0 0 6px}
+.dgs-item p{font-size:14px;margin:0}
+.dgs-flow{counter-reset:none;list-style:none;padding:0;margin:12px 0 0}
+.dgs-flow li{border:1px solid #dde0e5;border-radius:8px;padding:13px 15px;margin-bottom:9px;background:#fff}
+.dgs-flow b{display:block;font-size:15px;margin-bottom:3px;color:#c45200}
+.dgs-qa{border-bottom:1px solid #e1e4e8}
+.dgs-qa h3{margin:0;font-size:15px;padding:13px 4px;cursor:pointer}
+.dgs-qa .dgs-ans{padding:0 4px 13px;font-size:14px;color:#333}
+.dgs-cap{background:#0f0f10;color:#d8d8d8;font-size:14px;padding:15px 28px;margin:0}
+.dgs-foot{background:#222;color:#fff;text-align:center;font-size:14px;padding:20px 16px}
+@media (max-width:480px){
+.dgs-sec{padding:26px 15px}
+.dgs-sec h2{font-size:20px}
+.dgs-grid{grid-template-columns:1fr}
+.dgs-tbl{font-size:12.5px}
+.dgs-tbl th,.dgs-tbl td{padding:7px}
+.dgs-cap{padding:13px 15px}
+}
+</style>
+<div class="dgs-wrap">
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/4096d523630c1ae3728aa61f95c69167.jpg" alt="DJI 오즈모360 II 완벽 준비 콤보 Osmo 360 II 8K 360도 카메라">
+
+<section class="dgs-sec" itemscope itemtype="https://schema.org/Article">
+<h2 itemprop="headline">Osmo 360 II 완벽 준비 콤보 구성과 사양</h2>
+<div itemprop="articleBody">
+<p>Osmo 360 II 완벽 준비 콤보는 스탠더드 콤보 6종 구성에 <b>Osmo 조절식 양방향 퀵 릴리즈 어댑터 마운트</b>, <b>Osmo 1.2m 인비저블 셀피 스틱</b>, <b>Osmo 360 II 렌즈 교체 키트(싱글)</b> 3종을 추가한 9종 구성입니다.</p>
+<p>본체는 1/1.1인치 정사각형 CMOS 2개와 f/1.9 렌즈로 8K/60fps 360° 동영상과 120MP 360° 사진을 기록합니다. 셀피 스틱은 360° 촬영 시 영상에서 자동으로 지워지는 인비저블 방식이며, 렌즈는 사용자가 직접 교체할 수 있는 구조입니다.</p>
+
+<h3>구성품</h3>
+<table class="dgs-tbl dgs-cmp">
+<tr><th>품목</th><th>수량</th><th>비고</th></tr>
+<tr><td>Osmo 360 II</td><td>1</td><td>본체</td></tr>
+<tr><td>Osmo 익스트림 배터리 플러스 (2150 mAh)</td><td>1</td><td></td></tr>
+<tr><td>Osmo 360 카메라 보호 파우치</td><td>1</td><td></td></tr>
+<tr><td>Osmo 렌즈 클리닝 천</td><td>1</td><td></td></tr>
+<tr><td>USB-C to USB-C PD 케이블 (USB 3.1)</td><td>1</td><td></td></tr>
+<tr><td>Osmo 360 실리콘 렌즈 캡 2</td><td>1</td><td></td></tr>
+<tr class="dgs-on"><td>Osmo 조절식 양방향 퀵 릴리즈 어댑터 마운트</td><td>1</td><td>추가 구성</td></tr>
+<tr class="dgs-on"><td>Osmo 1.2m 인비저블 셀피 스틱</td><td>1</td><td>추가 구성</td></tr>
+<tr class="dgs-on"><td>Osmo 360 II 렌즈 교체 키트 (싱글)</td><td>1</td><td>추가 구성</td></tr>
+</table>
+<p class="dgs-note">미포함: 충전기, microSD 카드, 다기능 배터리 케이스 3, 인비저블 방수 케이스, 헤비 듀티 클램프 마운트 키트.</p>
+
+<h3>주요 사양</h3>
+<table class="dgs-tbl">
+<tr><th>이미지 센서</th><td>1/1.1인치 정사각형 CMOS × 2</td></tr>
+<tr><th>조리개 / ISO</th><td>f/1.9 / 100~51200</td></tr>
+<tr><th>파노라마 동영상</th><td>8K 7680×3840 @24/25/30/48/50/60fps</td></tr>
+<tr><th>파노라마 슬로 모션</th><td>4K 3840×1920 @100/200/240fps</td></tr>
+<tr><th>파노라마 사진</th><td>15520×7760 (120MP)</td></tr>
+<tr><th>다이내믹 레인지</th><td>14.5스톱 (실험실 측정, 8K/30fps 파노라마)</td></tr>
+<tr><th>저장</th><td>내장 128GB (사용 가능 105GB), microSD 최대 1TB, exFAT</td></tr>
+<tr><th>배터리</th><td>Li-ion 1S 2150mAh 8.3Wh, 8K/30fps 파노라마 최대 100분</td></tr>
+<tr><th>방수</th><td>10m (케이스 미사용) / 50m (인비저블 방수 케이스 사용, 별매), IP68</td></tr>
+<tr><th>크기 / 무게</th><td>61×36.3×81mm (L×W×H) / 183g</td></tr>
+</table>
+<p class="dgs-note">작동 온도 -20~45℃, 터치스크린 2.0인치 314×556 800cd/㎡, Wi-Fi 6, BLE 5.4. 배터리 시간은 25℃·화면 끔 등 통제 조건 측정값입니다.</p>
+</div>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/82dda0a4d22f24130393972a06dc6bd1.jpg" alt="오즈모360 II 네이티브 8K 화질 14.5스톱 Spotlight Follow"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/78c7ea06e11ef53e7bf4738d291da04c.jpg" alt="오즈모360 II 네이티브 8K 화질 14.5스톱 Spotlight Follow"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/7e0e4bf437aeb731245f420f698eb9c8.jpg" alt="오즈모360 II 네이티브 8K 화질 14.5스톱 Spotlight Follow">
+
+<p class="dgs-cap">셀피 스틱 연출 예시(작은 행성·보블헤드·드론 뷰·거대한 발). 본 콤보에는 1.2m 인비저블 셀피 스틱이 포함됩니다.</p>
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/b8e525600f35fd2df5d5693ff5e9ffe2.jpg" alt="오즈모360 II 완벽 준비 콤보 인비저블 셀피 스틱 스마트 촬영 편집"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/7e710b0a35ce6d94d329b8cd78d62c0b.jpg" alt="오즈모360 II 완벽 준비 콤보 인비저블 셀피 스틱 스마트 촬영 편집"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/d8f0d45755099b81ab401f87c301a562.jpg" alt="오즈모360 II 완벽 준비 콤보 인비저블 셀피 스틱 스마트 촬영 편집">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/e249c8254e09607feca34866de2319fb.jpg" alt="오즈모360 II 4-in-1 360도 카메라 액션 카메라 짐벌 카메라"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/291bc33dcf76f38b403808922d0e3a6d.jpg" alt="오즈모360 II 4-in-1 360도 카메라 액션 카메라 짐벌 카메라"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/828b3576bbdba2c37818f5fc1d17ce8f.jpg" alt="오즈모360 II 4-in-1 360도 카메라 액션 카메라 짐벌 카메라">
+<p class="dgs-cap">'인비저블 드론' 항공 시점은 Osmo 2.5m 확장 카본 파이버 셀피 스틱(별매) 사용 기준입니다.</p>
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/4d6e10f28274c8ba86b1b13cbf254b14.jpg" alt="오즈모360 II 2세대 16mm 1인치 360 이미징 8K 60fps AI SuperNight 2.0"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/45125af64d87508e861ad13db1a60754.jpg" alt="오즈모360 II 2세대 16mm 1인치 360 이미징 8K 60fps AI SuperNight 2.0">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/359af5ef86169373d7a0a8b2ff850c2e.jpg" alt="오즈모360 II 16K 360 타임랩스 8K 120fps 볼텍스 10-bit D-Log M"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/a645ee43354a7c5e2bc8e6611affdc3e.jpg" alt="오즈모360 II 16K 360 타임랩스 8K 120fps 볼텍스 10-bit D-Log M"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/bacaa212fc248aae849519cb1a8434ad.jpg" alt="오즈모360 II 16K 360 타임랩스 8K 120fps 볼텍스 10-bit D-Log M"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/fff2350a5dba7b1a40a5d62dabf7c1cd.jpg" alt="오즈모360 II 16K 360 타임랩스 8K 120fps 볼텍스 10-bit D-Log M">
+
+<section class="dgs-sec dgs-alt" itemscope itemtype="https://schema.org/Article">
+<h2 itemprop="headline">추천 사용자</h2>
+<div class="dgs-grid" itemprop="articleBody">
+<div class="dgs-item"><h3>360° 카메라 첫 구매</h3><p>마운트·셀피 스틱을 별도 선택할 필요 없이 촬영에 필요한 기본 액세서리를 한 번에 갖춥니다.</p></div>
+<div class="dgs-item"><h3>3인칭 팔로우 영상</h3><p>1.2m 인비저블 셀피 스틱은 360° 영상에서 자동 제거되어 따라오는 카메라 시점을 만듭니다.</p></div>
+<div class="dgs-item"><h3>렌즈 손상 대비</h3><p>교체용 고강도 렌즈와 공구가 든 렌즈 교체 키트(싱글) 포함. 현장에서 사용자 교체가 가능합니다.</p></div>
+<div class="dgs-item"><h3>1인 크리에이터</h3><p>Spotlight Follow 자동 프레이밍(최대 4K/30fps 플랫 내보내기)과 촬영 후 리프레임으로 구도를 정합니다.</p></div>
+<div class="dgs-item"><h3>Osmo 액세서리 보유자</h3><p>양방향 퀵 릴리즈 자석 결합과 6.35mm(1/4") 나사산으로 기존 Osmo 생태계·삼각대와 연결됩니다.</p></div>
+<div class="dgs-item"><h3>야간·저조도 촬영</h3><p>f/1.9 조리개와 AI SuperNight 2.0(최대 8K/60fps) 노이즈 감소로 야경 계조를 확보합니다.</p></div>
+</div>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/9b096cdb7042d4dadbe3cc16be8766eb.jpg" alt="오즈모360 II OsmoAudio DJI Mic 직접 연결 DaVinci Resolve Premiere Pro 플러그인"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/a509d99adc7ff872cad02beb64f262dd.jpg" alt="오즈모360 II OsmoAudio DJI Mic 직접 연결 DaVinci Resolve Premiere Pro 플러그인">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/af6458e02ee1c4339d149992d5f924d8.jpg" alt="오즈모360 II 105GB 내장 183g 8K 100분 촬영 22분 80% 고속 충전">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/004109edc5f253433ab4157ba947befc.jpg" alt="Osmo 360 II 1세대 Osmo 360 일반 360도 카메라 사양 비교">
+
+<section class="dgs-sec" itemscope itemtype="https://schema.org/Article">
+<h2 itemprop="headline">Osmo 360 II 콤보별 구성 비교</h2>
+<div itemprop="articleBody">
+<p>네 콤보의 본체 사양은 동일하며, 동봉 액세서리만 다릅니다.</p>
+<table class="dgs-tbl dgs-cmp">
+<tr><th>품목</th><th class="dgs-on">완벽 준비</th><th>스탠더드</th><th>어드벤처</th><th>리미트리스 라이딩</th></tr>
+<tr><td>익스트림 배터리 플러스 2150mAh</td><td class="dgs-on">×1</td><td>×1</td><td>×3</td><td>×1</td></tr>
+<tr><td>다기능 배터리 케이스 3</td><td class="dgs-on">-</td><td>-</td><td>×1</td><td>-</td></tr>
+<tr><td>보호 파우치 / 클리닝 천 / PD 케이블 / 실리콘 렌즈 캡 2</td><td class="dgs-on">×1 각</td><td>×1 각</td><td>×1 각</td><td>×1 각</td></tr>
+<tr><td>조절식 양방향 퀵 릴리즈 어댑터 마운트</td><td class="dgs-on">×1</td><td>-</td><td>×1</td><td>-</td></tr>
+<tr><td>1.2m 인비저블 셀피 스틱</td><td class="dgs-on">×1</td><td>-</td><td>×1</td><td>-</td></tr>
+<tr><td>헤비 듀티 클램프 마운트 키트</td><td class="dgs-on">-</td><td>-</td><td>-</td><td>×1</td></tr>
+<tr><td>렌즈 교체 키트 (싱글)</td><td class="dgs-on">×1</td><td>-</td><td>-</td><td>-</td></tr>
+<tr><td>구성 성격</td><td class="dgs-on">셀피 스틱 + 렌즈 정비</td><td>기본</td><td>장시간 촬영</td><td>모터사이클 장착</td></tr>
+</table>
+<p class="dgs-note">DJI 제공 구성품 표 기준. 어드벤처 콤보와의 차이는 배터리 2개·배터리 케이스 대신 렌즈 교체 키트(싱글)가 들어 있다는 점입니다.</p>
+</div>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/873bb84746a383866dda86dd30159181.jpg" alt="DJI Osmo 360 시리즈 Nano 시리즈 Action 시리즈 비교">
+
+<p class="dgs-cap">아래 액세서리 중 본 콤보 포함품: 렌즈 교체 키트(싱글), 양방향 퀵 릴리즈 어댑터 마운트, 1.2m 인비저블 셀피 스틱. 배터리 연장 로드, 헤비 듀티 클램프 마운트 키트, 바이크 후면 마운트 키트, 인비저블 방수 케이스는 별매입니다.</p>
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/83602c4dae534215502d3d33ffcf6805.jpg" alt="Osmo 360 II 렌즈 교체 키트 양방향 퀵 릴리즈 어댑터 마운트 인비저블 셀피 스틱"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/b26f5c2f07ff8506a5ab82abfcb1a594.jpg" alt="Osmo 360 II 렌즈 교체 키트 양방향 퀵 릴리즈 어댑터 마운트 인비저블 셀피 스틱"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/13b1288657aa3f2f49e07837e34d89a8.jpg" alt="Osmo 360 II 렌즈 교체 키트 양방향 퀵 릴리즈 어댑터 마운트 인비저블 셀피 스틱">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/bc49498154ac25ee3add2f382150d5e7.jpg" alt="오즈모360 II 완벽 준비 콤보 구성품 표">
+
+<section class="dgs-sec dgs-alt" itemscope itemtype="https://schema.org/HowTo">
+<h2 itemprop="name">구매 전 확인 4단계</h2>
+<p itemprop="description">완벽 준비 콤보 선택과 초기 설정 순서입니다.</p>
+<ol class="dgs-flow">
+<li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">1단계 · 콤보 구성 확정</b><span itemprop="text">셀피 스틱과 렌즈 교체 키트가 필요하면 완벽 준비, 예비 배터리 3개 구성은 어드벤처, 차량 장착용 클램프는 리미트리스 라이딩 콤보를 선택합니다.</span></li>
+<li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">2단계 · 충전·저장 매체 준비</b><span itemprop="text">충전기는 미포함입니다. 30W 이상 PD 3.0 USB-C 충전기 기준 22분에 80% 충전됩니다. 내장 105GB 외 추가 용량은 microSD(최대 1TB, exFAT)로 확장합니다.</span></li>
+<li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">3단계 · 활성화와 펌웨어</b><span itemprop="text">스마트폰 NFC를 켜고 DJI Mimo 앱을 설치한 뒤 원터치 연결로 활성화하고 최신 펌웨어로 업데이트합니다.</span></li>
+<li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">4단계 · 보증 서비스 검토</b><span itemprop="text">사고 파손 교체 서비스가 필요하면 별도 상품인 오즈모 360 II 케어 리프레시 1년 또는 2년을 함께 주문합니다(DJI 지정 가입 기간 내 등록).</span></li>
+</ol>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/905536e5c8dfd7bf7a0564b53bb8f22b.jpg" alt="Osmo 360 II 상세 사양표"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/7c66d9ae325671f101f59cb5dbba57bf.jpg" alt="Osmo 360 II 상세 사양표"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/369e1c3177298f09953b8b339f988a22.jpg" alt="Osmo 360 II 상세 사양표"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/bc010b26d2bec1440705ff1c2244b3cd.jpg" alt="Osmo 360 II 상세 사양표">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/d1473f3c2ee5d6da45edd3e5e5e636da.jpg" alt="Osmo 360 II 자주 하는 질문"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/33a08bfd20a981c2a4c8cc7129034d23.jpg" alt="Osmo 360 II 자주 하는 질문"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/cc30df261293811589645f6dfcbb48f9.jpg" alt="Osmo 360 II 자주 하는 질문">
+
+<section class="dgs-sec" itemscope itemtype="https://schema.org/FAQPage">
+<h2>FAQ</h2>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">스탠더드 콤보 대비 추가 구성은?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">조절식 양방향 퀵 릴리즈 어댑터 마운트, 1.2m 인비저블 셀피 스틱, 렌즈 교체 키트(싱글) 3종이 추가됩니다. 배터리 수량(1개)과 본체 사양은 같습니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">어드벤처 콤보와 차이는?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">어드벤처 콤보는 배터리 3개와 다기능 배터리 케이스 3을 포함하고 렌즈 교체 키트는 없습니다. 완벽 준비 콤보는 배터리 1개, 배터리 케이스 없음, 렌즈 교체 키트(싱글) 포함입니다. 어댑터 마운트와 1.2m 셀피 스틱은 양쪽 모두 포함입니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">렌즈 교체 키트(싱글) 내용은?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">교체용 고강도 렌즈와 교체 공구로 구성된 키트입니다. Osmo 360 II 렌즈 표면에는 이온 스퍼터링 코팅이 적용되어 있으며 사용자가 직접 교체할 수 있습니다. 키트는 싱글·듀얼 두 종류이고 본 콤보는 싱글입니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">인비저블 셀피 스틱은 영상에 보이나요?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">Osmo 360 II로 360° 촬영하면 셀피 스틱이 영상에서 자동으로 사라져, 카메라가 피사체를 따라오는 듯한 3인칭 팔로우 캠 영상이 됩니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">배터리 시간과 충전 시간은?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">2150mAh(8.3Wh) 배터리로 8K/30fps 파노라마 기준 최대 100분입니다. 30W 이상 PD 3.0 USB-C 충전기로 80%까지 22분이며, 두 값 모두 25℃ 실험실 측정값입니다. 충전 온도는 5~40℃입니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">방수 성능은?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">IP68, 본체 단독 수심 10m입니다. 수중에서는 렌즈 굴절로 스티칭 오류가 생길 수 있어 인비저블 방수 케이스(별매, 최대 50m) 사용이 권장되며, 케이스 사용 시 안전 스티칭 거리는 1m입니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">지원 파일 형식과 저장 용량은?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">파노라마 동영상은 OSV, 플랫 동영상은 MP4(HEVC), 사진은 JPEG·RAW입니다. 내장 128GB 중 105GB를 쓸 수 있고 microSD는 최대 1TB까지 지원합니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">DJI 마이크 연결이 되나요?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">OsmoAudio로 DJI Mic 3, DJI Mic Mini 2 등을 수신기 없이 직접 연결할 수 있습니다. DJI Mic 1세대는 직접 연결을 지원하지 않으며, 마이크는 별매입니다.</div></div></div>
+<div class="dgs-qa" itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><h3 itemprop="name" onclick="dgsToggle(this)">케어 리프레시가 포함되나요?</h3><div class="dgs-ans" itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><div itemprop="text">포함되지 않습니다. 필요하면 별도 상품인 오즈모 360 II 케어 리프레시 1년 또는 2년을 함께 주문해 주세요. DJI 지정 가입 기간 안에 등록해야 합니다.</div></div></div>
+</section>
+
+<div class="dgs-foot">드론박스는 DJI 정품만 판매합니다 · 기술 문의는 상품 문의 게시판</div>
+</div>
+<script>
+function dgsToggle(el){var a=el.nextElementSibling;if(!a){return;}a.style.display=(a.style.display==='none')?'block':'none';}
+</script>]]></goodsDescription>
+<goodsDescriptionSameFl>y</goodsDescriptionSameFl>
+</goods_data>
+</data>
