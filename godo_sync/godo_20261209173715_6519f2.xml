@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+<goods_data idx="1">
+<goodsNo>1000001685</goodsNo>
+<goodsNmFl>d</goodsNmFl>
+<goodsNm>DJI 오즈모 액션 6 에센셜 콤보 Osmo Action 6 4K 방수 액션캠</goodsNm>
+<goodsDisplayFl>y</goodsDisplayFl>
+<goodsDisplayMobileFl>y</goodsDisplayMobileFl>
+<goodsSellFl>y</goodsSellFl>
+<goodsSellMobileFl>y</goodsSellMobileFl>
+<scmNo>1</scmNo>
+<cateCd>002</cateCd>
+<allCateCd>002|002019012|002019</allCateCd>
+<goodsState>n</goodsState>
+<goodsPermission>all</goodsPermission>
+<taxFreeFl>t</taxFreeFl>
+<taxPercent>10.0</taxPercent>
+<stockFl>n</stockFl>
+<soldOutFl>n</soldOutFl>
+<imageStorage>url</imageStorage>
+<restockFl>y</restockFl>
+<mileageFl>c</mileageFl>
+<goodsDiscountFl>n</goodsDiscountFl>
+<payLimitFl>n</payLimitFl>
+<optionFl>n</optionFl>
+<optionTextFl>n</optionTextFl>
+<addGoodsFl>n</addGoodsFl>
+<deliverySno>2</deliverySno>
+<relationFl>n</relationFl>
+<imgDetailViewFl>y</imgDetailViewFl>
+<externalVideoFl>n</externalVideoFl>
+<detailInfoDelivery>002001</detailInfoDelivery>
+<detailInfoAS>003002</detailInfoAS>
+<detailInfoRefund>0</detailInfoRefund>
+<detailInfoExchange>005001</detailInfoExchange>
+<goodsPrice>566000.00</goodsPrice>
+<imageUpdate>N</imageUpdate>
+<goodsDescription><![CDATA[<script data-bdinfo="v1">(function(){function run(){var L=document.querySelector('.item_detail_list');if(!L||L.querySelector('dl[data-bdinfo]'))return;var ref=null,model=null;L.querySelectorAll('dl').forEach(function(d){var t=d.querySelector('dt');if(!t)return;var s=t.textContent.trim();if(s==='배송비')ref=d;if(s==='모델명'&&!d.getAttribute('data-bdq'))model=d;});if(model)model.style.display='none';var rows='<dt>제조사</dt><dd>DJI (공식 수입상품)</dd>|<dt>구매서류</dt><dd>공공기관 · 학교 · 기업체 납품서류 가능</dd>|<dt>기술지원</dt><dd>드론박스 A/S센터 및 DJI공식센터 가능</dd>|<dt>고객상담</dt><dd>드론박스 0507-1337-7089</dd>'.split('|');var after=ref;rows.forEach(function(r){var d=document.createElement('dl');d.setAttribute('data-bdinfo','1');d.innerHTML=r;if(after&&after.parentNode){after.parentNode.insertBefore(d,after.nextSibling);after=d;}else{L.appendChild(d);}});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();</script>
+<div class="oa6x-wrap" style="max-width:1000px;margin:0 auto;font-size:16px;line-height:1.7;color:#1a1a1a;">
+<style>
+.oa6x-wrap img{display:block;width:100%;max-width:1000px;height:auto;margin:0 auto;}
+.oa6x-sec{padding:34px 26px;background:#fff;}
+.oa6x-sec h2{font-size:23px;line-height:1.4;margin:0 0 14px;color:#111;border-bottom:2px solid #111;padding-bottom:8px;}
+.oa6x-sec h3{font-size:18px;margin:22px 0 10px;color:#111;}
+.oa6x-sec p{margin:0 0 10px;}
+.oa6x-tbl{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0 6px;}
+.oa6x-tbl th,.oa6x-tbl td{border:1px solid #d5d8dc;padding:9px 10px;text-align:left;vertical-align:top;}
+.oa6x-tbl th{background:#f2f3f5;width:30%;font-weight:700;}
+.oa6x-tbl thead th{width:auto;text-align:center;background:#2b2f36;color:#fff;}
+.oa6x-tbl td.oa6x-c{text-align:center;}
+.oa6x-on{background:#fff4e0;font-weight:700;}
+.oa6x-note{font-size:13px;color:#666;}
+.oa6x-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.oa6x-card{border:1px solid #d5d8dc;border-radius:6px;padding:14px 16px;}
+.oa6x-card strong{display:block;font-size:16px;margin-bottom:6px;color:#c25b00;}
+.oa6x-step{border:1px solid #d5d8dc;border-radius:6px;padding:12px 16px;margin:0 0 10px;}
+.oa6x-faq details{border-bottom:1px solid #d5d8dc;padding:12px 0;}
+.oa6x-faq summary{cursor:pointer;font-weight:700;font-size:16px;}
+.oa6x-warn{border-left:4px solid #c25b00;background:#fbf6ef;padding:12px 16px;font-size:15px;}
+.oa6x-foot{background:#2b2f36;color:#fff;text-align:center;padding:18px 12px;font-size:15px;}
+@media (max-width:480px){
+.oa6x-sec{padding:24px 14px;}
+.oa6x-sec h2{font-size:19px;}
+.oa6x-grid{grid-template-columns:1fr;}
+.oa6x-tbl{font-size:13px;}
+.oa6x-tbl th,.oa6x-tbl td{padding:7px 6px;}
+}
+</style>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/3e110283657aaf9e43922aeda88e3558.jpg" alt="DJI Osmo Action 6 에센셜 콤보 액션 카메라 메인 이미지">
+
+<section class="oa6x-sec" itemscope itemtype="https://schema.org/Article">
+<h2 itemprop="headline">DJI Osmo Action 6 에센셜 콤보 — 제품 개요와 사양</h2>
+<div itemprop="articleBody">
+<p>Osmo Action 6는 15.9mm(1/1.1인치) 정사각형 CMOS와 f/2.0~f/4.0 가변 조리개 렌즈를 탑재한 액션 카메라입니다. 환산 픽셀 크기 2.4μm, 다이내믹 레인지 최대 13.5스톱입니다.</p>
+<p>동영상은 4:3 비율 기준 최대 4K/120fps, 1080p 최대 240fps를 지원하며 10-bit D-Log M 컬러 모드로 후보정 여지를 확보합니다. 정지 사진은 최대 7168×5376(약 38MP)입니다.</p>
+<p>에센셜 콤보는 본체·배터리 1개·양방향 퀵 릴리즈 어댑터 마운트·고정 나사·PD 케이블·미끄럼 방지 패드 6종 구성입니다. 스탠다드 콤보 대비 <b>곡면 부착 베이스가 제외</b>되어 있으며, 본체 사양은 모든 콤보가 동일합니다.</p>
+
+<h3>구성품 (에센셜 콤보)</h3>
+<table class="oa6x-tbl">
+<tbody>
+<tr><th>Osmo Action 6</th><td>× 1</td></tr>
+<tr><th>Osmo Action 익스트림 배터리 플러스 (1950 mAh)</th><td>× 1</td></tr>
+<tr><th>Osmo 양방향 퀵 릴리즈 어댑터 마운트</th><td>× 1</td></tr>
+<tr><th>Osmo 고정 나사</th><td>× 1</td></tr>
+<tr><th>USB-C to USB-C PD 케이블 (USB 3.1)</th><td>× 1</td></tr>
+<tr><th>Osmo Action 미끄럼 방지 패드</th><td>× 1</td></tr>
+</tbody>
+</table>
+<p class="oa6x-note">미포함: 곡면 부착 베이스, 다기능 배터리 케이스 3, 확장 로드(1.5m), 매크로 렌즈, FOV 부스트 렌즈, 방수 케이스, 무선 마이크.</p>
+
+<h3>주요 사양</h3>
+<table class="oa6x-tbl">
+<tbody>
+<tr><th>이미지 센서</th><td>15.9mm(1/1.1″) CMOS / 환산 픽셀 2.4μm / DR 최대 13.5스톱</td></tr>
+<tr><th>렌즈</th><td>FOV 155° / 조리개 f/2.0~f/4.0 / 포커스 범위 0.2m~∞ (f/4.0)</td></tr>
+<tr><th>ISO</th><td>사진 100~25600 / 동영상 100~51200 (51200은 SuperNight 전용)</td></tr>
+<tr><th>동영상 해상도</th><td>4K(4:3, 3840×2880) 최대 120fps / 4K(16:9) 최대 120fps / 4K 맞춤(3840×3840) 최대 60fps / 1080p 최대 240fps</td></tr>
+<tr><th>비트레이트·형식</th><td>최대 120Mbps / MP4(HEVC) / 사진 JPEG·RAW</td></tr>
+<tr><th>안정화</th><td>EIS: RockSteady 3.0·3.0+, HorizonBalancing, HorizonSteady</td></tr>
+<tr><th>방수</th><td>20m(케이스 미사용) / 60m(방수 케이스 사용, 별매) / IP68</td></tr>
+<tr><th>저장</th><td>내장 64GB(사용 가능 50GB) / microSD 최대 1TB / exFAT</td></tr>
+<tr><th>배터리</th><td>Li-ion 1S 1950mAh, 7.5Wh, 3.87V / 작동 시간 240분 (25°C, 1080p/24fps, RockSteady 켜짐, Wi-Fi·화면 꺼짐 측정)</td></tr>
+<tr><th>디스플레이</th><td>전면 1.46″ 342×342 / 후면 2.5″ 400×712, 피크 1000cd/m²</td></tr>
+<tr><th>크기·무게</th><td>72.8×47.2×33.1mm / 149g</td></tr>
+<tr><th>작동·충전 온도</th><td>-20~45°C / 5~40°C</td></tr>
+<tr><th>무선</th><td>Wi-Fi 6.0 (802.11 a/b/g/n/ac/ax) / BLE 5.1</td></tr>
+<tr><th>오디오</th><td>마이크 3개 / 16-bit 48kHz AAC</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/05b2cb7a784f375094c17baf55b49c2a.jpg" alt="DJI Osmo Action 6 에센셜 콤보 핵심 사양 요약 가변 조리개 1/1.1인치 센서 50GB 내장"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/1db6d6931721bf958d6f2059acd83764.jpg" alt="DJI Osmo Action 6 에센셜 콤보 핵심 사양 요약 가변 조리개 1/1.1인치 센서 50GB 내장">
+<div data-oa6="splash" style="max-width:860px;margin:48px auto;text-align:center;"><video src="https://cdn.jsdelivr.net/gh/rakia3500-max/bitdrone-web-scripts@1169b5c9e0db189103980f1aa8574c2c0c5fea61/media/oa6/oa6_waterproof_dark.mp4" poster="https://cdn.jsdelivr.net/gh/rakia3500-max/bitdrone-web-scripts@1169b5c9e0db189103980f1aa8574c2c0c5fea61/media/oa6/oa6_waterproof_dark.jpg" autoplay muted loop playsinline preload="auto" aria-label="오즈모 액션 6 방수 연출 영상" style="display:block;width:100%;max-width:860px;height:auto;margin:0 auto;border-radius:12px;"></video><p style="margin:14px 0 0;font-size:17px;font-weight:700;color:#191F28;line-height:1.5;">케이스 없이 수심 20m 방수 · IP68</p><p style="margin:4px 0 0;font-size:13px;color:#8B95A1;line-height:1.5;">방수 케이스(별매)를 쓰면 60m · 연출 영상 · AI로 만든 장면입니다</p></div>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/996703379b1b2a59816b910361ad31f3.jpg" alt="DJI Osmo Action 6 에센셜 콤보 f/2.0-f/4.0 가변 조리개 SuperNight 4K 맞춤 모드 10-bit D-Log M"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/e6011d44dbbf72dbc73a7e0221b1f3f2.jpg" alt="DJI Osmo Action 6 에센셜 콤보 f/2.0-f/4.0 가변 조리개 SuperNight 4K 맞춤 모드 10-bit D-Log M"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/7e617faee02e802a9fc927d137d78c5f.jpg" alt="DJI Osmo Action 6 에센셜 콤보 f/2.0-f/4.0 가변 조리개 SuperNight 4K 맞춤 모드 10-bit D-Log M"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/3996b9496bead24c5510bc1dcd96325d.jpg" alt="DJI Osmo Action 6 에센셜 콤보 f/2.0-f/4.0 가변 조리개 SuperNight 4K 맞춤 모드 10-bit D-Log M">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/e55378c3b8f8af577735826a1d0a0e44.jpg" alt="DJI Osmo Action 6 에센셜 콤보 RockSteady 3.0 HorizonSteady 2배 무손실 줌 FOV 155도"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/4456f619dfe149f3dd54597730a9d203.jpg" alt="DJI Osmo Action 6 에센셜 콤보 RockSteady 3.0 HorizonSteady 2배 무손실 줌 FOV 155도"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/50ae3d4722c79522f523aed6589b61e3.jpg" alt="DJI Osmo Action 6 에센셜 콤보 RockSteady 3.0 HorizonSteady 2배 무손실 줌 FOV 155도">
+
+<section class="oa6x-sec" itemscope itemtype="https://schema.org/Article">
+<h2 itemprop="headline">추천 사용 환경</h2>
+<div class="oa6x-grid" itemprop="articleBody">
+<div class="oa6x-card"><strong>핸드헬드·삼각대 위주 촬영</strong>곡면 부착 베이스 없이 양방향 퀵 릴리즈 어댑터 마운트 하나로 셀카봉·삼각대·핸들바 마운트에 연결하는 구성에 맞습니다.</div>
+<div class="oa6x-card"><strong>저조도 도심 촬영</strong>1/1.1″ 센서와 f/2.0 개방, SuperNight 모드(최대 4K/60fps, ISO 최대 51200)로 야간 노이즈를 억제합니다.</div>
+<div class="oa6x-card"><strong>사이클링·모터사이클 POV</strong>RockSteady 3.0과 360° HorizonSteady(16:9, 60fps 이하)로 회전·진동 상황에서 수평을 유지합니다.</div>
+<div class="oa6x-card"><strong>스노클링·수면 촬영</strong>무케이스 20m 방수, 수심 1m부터 활성화되는 수압계, 색온도 센서 기반 수중 색상 복원을 지원합니다.</div>
+<div class="oa6x-card"><strong>세로형 숏폼 제작</strong>4K 맞춤 모드(3840×3840)로 촬영 후 16:9·9:16·4:3으로 재구성할 수 있고, 9:16 4K 녹화도 직접 지원합니다.</div>
+<div class="oa6x-card"><strong>동계 스포츠</strong>작동 온도 -20~45°C, 2m 이내 손바닥 제스처 녹화와 음성 제어(중국어·영어)로 장갑 착용 상태에서도 조작합니다.</div>
+</div>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/f46b48e8aef9af1070e119c7dbf92da6.jpg" alt="DJI Osmo Action 6 에센셜 콤보 1950mAh 배터리 240분 듀얼 OLED 화면 Wi-Fi 6.0 USB 3.1 전송"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/1572559480709d69eb12da683484629a.jpg" alt="DJI Osmo Action 6 에센셜 콤보 1950mAh 배터리 240분 듀얼 OLED 화면 Wi-Fi 6.0 USB 3.1 전송"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/f9a58de1b1988800206955d4a9ed16a3.jpg" alt="DJI Osmo Action 6 에센셜 콤보 1950mAh 배터리 240분 듀얼 OLED 화면 Wi-Fi 6.0 USB 3.1 전송">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/e9f93ea10088f9244869eaaf4090a86a.jpg" alt="DJI Osmo Action 6 에센셜 콤보 OsmoAudio 마이크 연결 기압계 수압계 세로 모드 슈퍼 슬로 모션"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/b654d415d0a56ce1fb4b109d394084d0.jpg" alt="DJI Osmo Action 6 에센셜 콤보 OsmoAudio 마이크 연결 기압계 수압계 세로 모드 슈퍼 슬로 모션"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/984fff1a68e53f6a11c7ef5bc8c022ba.jpg" alt="DJI Osmo Action 6 에센셜 콤보 OsmoAudio 마이크 연결 기압계 수압계 세로 모드 슈퍼 슬로 모션"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/11ef6dde5c63b9574341c6fd29493648.jpg" alt="DJI Osmo Action 6 에센셜 콤보 OsmoAudio 마이크 연결 기압계 수압계 세로 모드 슈퍼 슬로 모션"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/b09821e53da47156bd03d5c224d72033.jpg" alt="DJI Osmo Action 6 에센셜 콤보 OsmoAudio 마이크 연결 기압계 수압계 세로 모드 슈퍼 슬로 모션"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/6e7b48ef6ae41eddf8d990b30a20ce7c.jpg" alt="DJI Osmo Action 6 에센셜 콤보 OsmoAudio 마이크 연결 기압계 수압계 세로 모드 슈퍼 슬로 모션">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/6c1a7b9c23dabdea69f0922592a7a0d6.jpg" alt="DJI Osmo Action 6 에센셜 콤보 Mimo 앱 InvisiStick D-Log M 컬러 복원"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/fe6b65e34d9d0c6801a34a000c6630ce.jpg" alt="DJI Osmo Action 6 에센셜 콤보 Mimo 앱 InvisiStick D-Log M 컬러 복원">
+
+<section class="oa6x-sec" itemscope itemtype="https://schema.org/Article">
+<h2 itemprop="headline">콤보별 구성 비교 (에센셜 · 스탠다드 · 어드벤처)</h2>
+<div itemprop="articleBody">
+<table class="oa6x-tbl">
+<thead><tr><th>항목</th><th>에센셜 (본 상품)</th><th>스탠다드</th><th>어드벤처</th></tr></thead>
+<tbody>
+<tr><th>본체</th><td class="oa6x-c oa6x-on">×1</td><td class="oa6x-c">×1</td><td class="oa6x-c">×1</td></tr>
+<tr><th>익스트림 배터리 플러스 1950mAh</th><td class="oa6x-c oa6x-on">×1</td><td class="oa6x-c">×1</td><td class="oa6x-c">×3</td></tr>
+<tr><th>양방향 퀵 릴리즈 어댑터 마운트</th><td class="oa6x-c oa6x-on">×1</td><td class="oa6x-c">×1</td><td class="oa6x-c">×2</td></tr>
+<tr><th>곡면 부착 베이스</th><td class="oa6x-c oa6x-on">-</td><td class="oa6x-c">×1</td><td class="oa6x-c">×1</td></tr>
+<tr><th>고정 나사</th><td class="oa6x-c oa6x-on">×1</td><td class="oa6x-c">×1</td><td class="oa6x-c">×2</td></tr>
+<tr><th>PD 케이블 (USB 3.1)</th><td class="oa6x-c oa6x-on">×1</td><td class="oa6x-c">×1</td><td class="oa6x-c">×1</td></tr>
+<tr><th>다기능 배터리 케이스 3</th><td class="oa6x-c oa6x-on">-</td><td class="oa6x-c">-</td><td class="oa6x-c">×1</td></tr>
+<tr><th>확장 로드 1.5m</th><td class="oa6x-c oa6x-on">-</td><td class="oa6x-c">-</td><td class="oa6x-c">×1</td></tr>
+<tr><th>미끄럼 방지 패드</th><td class="oa6x-c oa6x-on">×1</td><td class="oa6x-c">×1</td><td class="oa6x-c">×1</td></tr>
+<tr><th>본체 사양</th><td class="oa6x-c" colspan="3">3종 동일 (센서·렌즈·방수·배터리 용량·무게)</td></tr>
+</tbody>
+</table>
+<p class="oa6x-note">출처: DJI 구성품 표(하단 9번 이미지).</p>
+</div>
+</section>
+
+<div class="oa6x-sec"><div class="oa6x-warn">다음 이미지의 매크로 렌즈·FOV 부스트 렌즈·DJI Mic 3·양방향 배터리 핸들·방수 케이스·확장 로드 키트·360° 손목 스트랩·로드 사이클링 액세서리 키트는 <b>본 에센셜 콤보 미포함(별도 판매)</b> 품목입니다.</div></div>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/5d68b36aa924af9777cc73ea68c8af30.jpg" alt="DJI Osmo Action 6 별도 판매 액세서리 및 사양 주석"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/3beb0ef44febe1082d7f52d73751d10f.jpg" alt="DJI Osmo Action 6 별도 판매 액세서리 및 사양 주석"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/76f08c40027967586c0da70c8d988174.jpg" alt="DJI Osmo Action 6 별도 판매 액세서리 및 사양 주석"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/61df8aa423fa1704033107dc799b36b8.jpg" alt="DJI Osmo Action 6 별도 판매 액세서리 및 사양 주석">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/a038b7582f908ba30fb167055ea17553.jpg" alt="DJI Osmo Action 6 콤보별 구성품 표 에센셜 콤보">
+
+<section class="oa6x-sec" itemscope itemtype="https://schema.org/HowTo">
+<h2 itemprop="name">구매 전 확인 4단계</h2>
+<div class="oa6x-step" itemprop="step" itemscope itemtype="https://schema.org/HowToStep">
+<p><b itemprop="name">1단계 · 마운트 방식 확인</b></p>
+<p itemprop="text">헬멧·차체 등 곡면 접착 장착이 필요하면 곡면 부착 베이스가 포함된 스탠다드 콤보, 장시간 촬영으로 배터리 3개와 다기능 배터리 케이스가 필요하면 어드벤처 콤보를 검토합니다. 핸드헬드·삼각대 위주라면 에센셜 콤보로 충분합니다.</p>
+</div>
+<div class="oa6x-step" itemprop="step" itemscope itemtype="https://schema.org/HowToStep">
+<p><b itemprop="name">2단계 · 저장 매체 선택</b></p>
+<p itemprop="text">내장 50GB 외에 microSD(최대 1TB, exFAT)를 추가할 수 있습니다. 권장 카드는 Lexar Professional SILVER PLUS·Kingston CANVAS Go! Plus U3 A2 V30 계열(64GB~1TB)입니다.</p>
+</div>
+<div class="oa6x-step" itemprop="step" itemscope itemtype="https://schema.org/HowToStep">
+<p><b itemprop="name">3단계 · 활성화와 펌웨어</b></p>
+<p itemprop="text">QS 버튼 길게 눌러 전원 ON → DJI Mimo 앱 설치 → 블루투스·Wi-Fi 활성화 후 카메라 연결 → 앱 안내에 따라 활성화를 완료하고 최신 펌웨어로 업데이트합니다.</p>
+</div>
+<div class="oa6x-step" itemprop="step" itemscope itemtype="https://schema.org/HowToStep">
+<p><b itemprop="name">4단계 · 수중 사용 전 점검</b></p>
+<p itemprop="text">배터리 함 커버·USB-C 포트 커버 체결과 글라스 렌즈 커버 조임을 확인합니다. 무케이스 사용은 수심 20m까지이며, 장시간·고압 환경은 방수 케이스(별매)를 권장합니다. 사용 후 담수 세척과 완전 건조가 필요합니다.</p>
+</div>
+</section>
+
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/7770ddb15f74744a5ba6c206e328de94.jpg" alt="DJI Osmo Action 6 에센셜 콤보 전체 사양"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/55ed25ebbfcf2db3129881d9f94b9b8d.jpg" alt="DJI Osmo Action 6 에센셜 콤보 전체 사양"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/c8744dd02a6cf1d7535f2a2d69153d9e.jpg" alt="DJI Osmo Action 6 에센셜 콤보 전체 사양"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/1eac7a24c8fddea21829e4ba6d4c4f2c.jpg" alt="DJI Osmo Action 6 에센셜 콤보 전체 사양">
+<img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/4026e2195a44dd7ddb4be198f166dcb8.jpg" alt="DJI Osmo Action 6 FAQ"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/f4d565d0b8ccf733c5830112ebe6c225.jpg" alt="DJI Osmo Action 6 FAQ"><img style="display:block;width:100%;max-width:100%;margin:0 auto;" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261209/52c2593f85c9098cf49613b2f826a484.jpg" alt="DJI Osmo Action 6 FAQ">
+
+<section class="oa6x-sec oa6x-faq" itemscope itemtype="https://schema.org/FAQPage">
+<h2>FAQ</h2>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">에센셜 콤보와 스탠다드 콤보의 구성 차이는?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">곡면 부착 베이스 포함 여부만 다릅니다. 스탠다드 콤보는 곡면 부착 베이스 ×1이 포함되고 에센셜 콤보는 미포함입니다. 그 밖의 구성(본체·배터리 1개·어댑터 마운트·고정 나사·PD 케이블·미끄럼 방지 패드)은 동일합니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">배터리 사양과 작동 시간은?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">익스트림 배터리 플러스 1950mAh(7.5Wh) 1개 포함. 작동 시간 240분은 25°C, 1080p/24fps(16:9), RockSteady 켜짐, Wi-Fi·음성 제어·제스처·화면 꺼짐 조건의 측정값이며 사용 조건에 따라 달라집니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">곡면(헬멧·차량) 장착이 가능한가요?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">에센셜 콤보에는 곡면 부착 베이스가 없어 곡면 접착 장착용 부품을 별도로 준비해야 합니다. 곡면 장착이 주 용도라면 스탠다드 콤보 선택을 권장합니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">방수 등급과 사용 조건은?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">본체 IP68, 케이스 없이 20m, 방수 케이스(별매) 사용 시 60m입니다. 수심 약 14m(0.14MPa)부터 셔터/녹화 버튼이 비활성화될 수 있으며, 온천·부식성 액체·미확인 액체 환경에서는 사용할 수 없습니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">내장 메모리 용량과 microSD 지원 범위는?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">64GB 내장 메모리 중 50GB를 사용할 수 있고, microSD는 최대 1TB(exFAT)까지 지원합니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">조리개 모드는 어떻게 구성되나요?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">자동 모드는 f/2.0-f/4.0, f/2.2-f/4.0, f/2.4-f/4.0, f/2.6-f/4.0, f/2.8-f/4.0 다섯 범위 중 선택하며 기본값은 f/2.0-f/4.0입니다. 고정 모드는 f/2.8(최소 포커스 35cm), 스타버스트 모드는 f/4.0(최소 포커스 20cm)입니다. 촬영 모드와 액세서리에 따라 제한될 수 있습니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">DJI 무선 마이크 직접 연결 조건은?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">OsmoAudio로 DJI 마이크 송신기 2대를 수신기 없이 직접 연결합니다. DJI Mic 1세대는 직접 연결을 지원하지 않으며, 마이크는 본 콤보에 포함되지 않습니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">파일 전송 속도는?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">Wi-Fi 6.0 무선 전송은 내장 메모리 기준 최대 80MB/s, SD 카드 기준 최대 50MB/s이며, 동봉된 USB-C to USB-C PD 케이블(USB 3.1)로 최대 300MB/s 유선 전송을 지원합니다.</p></div>
+</details>
+<details itemscope itemprop="mainEntity" itemtype="https://schema.org/Question">
+<summary itemprop="name">FOV 부스트 렌즈·매크로 렌즈가 포함되나요?</summary>
+<div itemscope itemprop="acceptedAnswer" itemtype="https://schema.org/Answer"><p itemprop="text">미포함(별도 판매)입니다. FOV 부스트 렌즈 장착 시 FOV가 182°로 확장되고, 매크로 렌즈는 11~75cm 포커스 범위를 제공합니다. 두 렌즈 모두 생활 방수만 지원하므로 다이빙에는 적합하지 않습니다.</p></div>
+</details>
+</section>
+
+<div class="oa6x-foot">드론박스는 DJI 정품만 판매합니다 · 기술 문의는 상품 문의 게시판을 이용해 주세요</div>
+</div>]]></goodsDescription>
+<goodsDescriptionSameFl>y</goodsDescriptionSameFl>
+</goods_data>
+</data>
