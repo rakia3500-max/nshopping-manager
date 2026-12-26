@@ -7,7 +7,7 @@
 - ga4_property_id  : GA4 속성 ID 숫자 (드론박스) — 선택
 """
 import json
-from urllib.parse import quote
+from urllib.parse import quote, unquote
 
 import pandas as pd
 import requests
@@ -28,17 +28,20 @@ def _token(creds) -> str:
 
 
 @st.cache_data(ttl=3600, show_spinner="서치콘솔 조회 중...")
-def _sc_query(sa_json: str, site: str, dims: tuple, days: int) -> list[dict]:
+def _sc_query(sa_json: str, site: str, dims: tuple, days: int, scope: str = "") -> list[dict]:
     creds = _sa_creds(sa_json, ["https://www.googleapis.com/auth/webmasters.readonly"])
     from datetime import date, timedelta
     end = date.today() - timedelta(days=2)
     start = end - timedelta(days=days)
+    body = {"startDate": start.isoformat(), "endDate": end.isoformat(),
+            "dimensions": list(dims), "rowLimit": 250}
+    if scope:
+        body["scope"] = scope
     r = requests.post(
         f"https://searchconsole.googleapis.com/webmasters/v3/sites/"
         f"{quote(site, safe='')}/searchAnalytics/query",
         headers={"Authorization": f"Bearer {_token(creds)}"},
-        json={"startDate": start.isoformat(), "endDate": end.isoformat(),
-              "dimensions": list(dims), "rowLimit": 250}, timeout=30)
+        json=body, timeout=30)
     r.raise_for_status()
     return r.json().get("rows", [])
 
@@ -65,6 +68,41 @@ def _df(rows, key_name):
                           "노출": r["impressions"],
                           "클릭률": f'{r["ctr"] * 100:.1f}%',
                           "평균 순위": round(r["position"], 1)} for r in rows])
+
+
+def _ai_df(rows, key_name):
+    """구글 AI 성과 표. scope=generativeAi 응답에는 position(평균 순위)이 없다."""
+    return pd.DataFrame([{key_name: unquote(r["keys"][0]), "노출": int(r["impressions"]),
+                          "클릭": int(r["clicks"]),
+                          "클릭률": f'{r["ctr"] * 100:.1f}%'} for r in rows])
+
+
+def _render_ai(sa_json: str, site: str, days: int):
+    """구글 AI 답변(AI 개요·AI 모드)에서 나온 노출·클릭. 실패해도 나머지 화면은 그대로 둔다."""
+    st.markdown("### 구글 AI 답변 노출·클릭")
+    try:
+        daily = _sc_query(sa_json, site, ("date",), days, "generativeAi")
+        pages = _sc_query(sa_json, site, ("page",), days, "generativeAi")
+    except Exception as e:
+        st.warning(f"구글 AI 성과 조회 실패: {e}")
+        return
+    if not daily and not pages:
+        st.info("이 기간에는 구글 AI 답변에 노출된 기록이 없습니다.")
+        return
+    clicks = sum(r["clicks"] for r in daily)
+    imps = sum(r["impressions"] for r in daily)
+    a1, a2, a3 = st.columns(3)
+    a1.metric("AI 노출", f"{imps:,.0f}")
+    a2.metric("AI 클릭", f"{clicks:,.0f}")
+    a3.metric("AI 클릭률", f"{clicks / imps * 100:.1f}%" if imps else "-")
+    st.caption("위 구글 검색 실적에 이미 포함된 숫자입니다. 구글은 AI 성과의 평균 순위를 제공하지 않습니다.")
+    pages = sorted(pages, key=lambda r: (-r["impressions"], -r["clicks"]))
+    st.markdown("#### AI 답변에 나온 페이지")
+    st.dataframe(_ai_df(pages[:20], "페이지"), use_container_width=True, hide_index=True,
+                 column_config={"페이지": st.column_config.LinkColumn("페이지")})
+    with st.expander("날짜별 AI 노출·클릭"):
+        st.dataframe(_ai_df(sorted(daily, key=lambda r: r["keys"][0], reverse=True), "날짜"),
+                     use_container_width=True, hide_index=True)
 
 
 def render(user_keys: dict):
@@ -138,6 +176,8 @@ def render(user_keys: dict):
             st.dataframe(_df(page1[:10], "검색어"), use_container_width=True, hide_index=True)
         with st.expander(f"전체 검색어 {len(q_rows)}개"):
             st.dataframe(_df(q_rows[:100], "검색어"), use_container_width=True, hide_index=True)
+
+    _render_ai(sa_json, site, days)
 
     # ── GA4 (드론박스 방문) — 드론박스 사이트를 선택했을 때만 표시 ──
     if ga4_pid and site2 and site == site2:
