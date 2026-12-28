@@ -685,9 +685,14 @@ def get_rank(kw, cid, sec):
     try:
         headers = {**HTTP_HEADERS, "X-Naver-Client-Id": cid, "X-Naver-Client-Secret": sec}
         time.sleep(random.uniform(0.8, 1.5))
-        res = requests.get("https://openapi.naver.com/v1/search/shop.json", headers=headers, params={"query": kw, "display": 100, "sort": "sim"}, timeout=10)
-        res.raise_for_status()
-        return res.json().get('items', [])
+        items = []
+        for start in range(1, 101, 20):  # 2027-01-25부터 display 최대 20 → 20개씩 나눠 받는다
+            res = requests.get("https://openapi.naver.com/v1/search/shop.json", headers=headers, params={"query": kw, "display": 20, "start": start, "sort": "sim"}, timeout=10)
+            res.raise_for_status()
+            page = res.json().get('items', [])
+            items += page
+            if len(page) < 20: break
+        return items
     except Exception as e:
         import logging as _log
         _log.warning(f"[get_rank] '{kw}' 오류: {type(e).__name__}: {e}")

@@ -104,10 +104,12 @@ def render(keys):
     if st.button("🎯 벤치마킹 분석", type="primary", disabled=not kw.strip()):
         with st.spinner("네이버쇼핑 조회 + 상세페이지 크롤링 + AI 분석 중... (20~40초)"):
             try:
-                r = requests.get("https://openapi.naver.com/v1/search/shop.json",
-                                 headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": csec},
-                                 params={"query": kw, "display": 40, "sort": "sim"}, timeout=10)
-                items = r.json().get("items", [])
+                items = []
+                for start in (1, 21):  # 2027-01-25부터 display 최대 20 → 20개씩 나눠 받는다
+                    r = requests.get("https://openapi.naver.com/v1/search/shop.json",
+                                     headers={"X-Naver-Client-Id": cid, "X-Naver-Client-Secret": csec},
+                                     params={"query": kw, "display": 20, "start": start, "sort": "sim"}, timeout=10)
+                    items += r.json().get("items", [])
             except Exception as e:
                 st.error(f"네이버쇼핑 조회 실패: {e}")
                 return

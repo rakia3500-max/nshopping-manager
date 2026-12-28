@@ -81,9 +81,14 @@ def get_rank(kw):
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
     }
     try:
-        res = requests.get("https://openapi.naver.com/v1/search/shop.json", headers=headers, params={"query": kw, "display": 100, "sort": "sim"}, timeout=10)
-        res.raise_for_status()
-        return res.json().get('items', [])
+        items = []
+        for start in range(1, 101, 20):  # 2027-01-25부터 display 최대 20 → 20개씩 나눠 받는다
+            res = requests.get("https://openapi.naver.com/v1/search/shop.json", headers=headers, params={"query": kw, "display": 20, "start": start, "sort": "sim"}, timeout=10)
+            res.raise_for_status()
+            page = res.json().get('items', [])
+            items += page
+            if len(page) < 20: break
+        return items
     except Exception as e:
         logging.warning(f"⚠️ {kw} 검색 에러: {e}")
         return []
