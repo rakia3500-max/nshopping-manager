@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+<goods_data idx="1">
+<goodsNo>1000001692</goodsNo>
+<goodsNmFl>d</goodsNmFl>
+<goodsNm>DJI 네오2 Neo 2 모션 플라이 모어 콤보 (DJI Goggles N3 포함) FPV 드론</goodsNm>
+<goodsDisplayFl>y</goodsDisplayFl>
+<goodsDisplayMobileFl>y</goodsDisplayMobileFl>
+<goodsSellFl>y</goodsSellFl>
+<goodsSellMobileFl>y</goodsSellMobileFl>
+<scmNo>1</scmNo>
+<cateCd>002</cateCd>
+<allCateCd>002|002019015|002019</allCateCd>
+<goodsState>n</goodsState>
+<goodsPermission>all</goodsPermission>
+<taxFreeFl>t</taxFreeFl>
+<taxPercent>10.0</taxPercent>
+<stockFl>n</stockFl>
+<soldOutFl>n</soldOutFl>
+<imageStorage>url</imageStorage>
+<restockFl>y</restockFl>
+<mileageFl>c</mileageFl>
+<goodsDiscountFl>n</goodsDiscountFl>
+<payLimitFl>n</payLimitFl>
+<optionFl>n</optionFl>
+<optionTextFl>n</optionTextFl>
+<addGoodsFl>y</addGoodsFl>
+<deliverySno>2</deliverySno>
+<relationFl>n</relationFl>
+<imgDetailViewFl>y</imgDetailViewFl>
+<externalVideoFl>n</externalVideoFl>
+<detailInfoDelivery>002001</detailInfoDelivery>
+<detailInfoAS>003002</detailInfoAS>
+<detailInfoRefund>0</detailInfoRefund>
+<detailInfoExchange>005001</detailInfoExchange>
+<goodsPrice>731000.00</goodsPrice>
+<kcmarkInfo><![CDATA[{"0": {"kcmarkDt": "", "kcmarkFl": "n", "kcmarkNo": "", "kcmarkDivFl": ""}}]]></kcmarkInfo>
+<imageUpdate>N</imageUpdate>
+<addGoodsData idx="1"><title>DJI 케어</title><mustFl>n</mustFl><goodsNoData idx="1">1000001017</goodsNoData><goodsNoData idx="2">1000001016</goodsNoData></addGoodsData>
+<addGoodsData idx="2"><title>악세사리</title><mustFl>n</mustFl><goodsNoData idx="1">1000001021</goodsNoData><goodsNoData idx="2">1000001020</goodsNoData><goodsNoData idx="3">1000001019</goodsNoData><goodsNoData idx="4">1000001018</goodsNoData></addGoodsData>
+</goods_data>
+</data>
