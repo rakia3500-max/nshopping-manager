@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+<goods_data idx="1">
+<goodsNmFl>d</goodsNmFl>
+<goodsNm>DJI Goggles N3 FPV 드론 고글 (아바타2, 아바타360, 네오2 호환)</goodsNm>
+<goodsDisplayFl>n</goodsDisplayFl>
+<goodsDisplayMobileFl>n</goodsDisplayMobileFl>
+<goodsSellFl>y</goodsSellFl>
+<goodsSellMobileFl>y</goodsSellMobileFl>
+<scmNo>1</scmNo>
+<cateCd>002</cateCd>
+<allCateCd>002019003|002019015|002019|002</allCateCd>
+<goodsState>n</goodsState>
+<goodsPermission>all</goodsPermission>
+<taxFreeFl>t</taxFreeFl>
+<taxPercent>10.0</taxPercent>
+<stockFl>n</stockFl>
+<soldOutFl>n</soldOutFl>
+<imageStorage>url</imageStorage>
+<restockFl>y</restockFl>
+<mileageFl>c</mileageFl>
+<goodsDiscountFl>n</goodsDiscountFl>
+<payLimitFl>n</payLimitFl>
+<optionFl>n</optionFl>
+<optionTextFl>n</optionTextFl>
+<addGoodsFl>n</addGoodsFl>
+<deliverySno>2</deliverySno>
+<relationFl>n</relationFl>
+<imgDetailViewFl>y</imgDetailViewFl>
+<externalVideoFl>n</externalVideoFl>
+<detailInfoDelivery>002001</detailInfoDelivery>
+<detailInfoAS>003002</detailInfoAS>
+<detailInfoRefund>0</detailInfoRefund>
+<detailInfoExchange>005001</detailInfoExchange>
+<imageUpdate>Y</imageUpdate>
+<magnifyImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/53123411c2b9fda067eb5aa068cc205f.jpg</magnifyImageData>
+<magnifyImageData idx="2">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/c3df618ae3c6f6062fa0c570b5eb20ae.jpg</magnifyImageData>
+<detailImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/53123411c2b9fda067eb5aa068cc205f.jpg</detailImageData>
+<detailImageData idx="2">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/c3df618ae3c6f6062fa0c570b5eb20ae.jpg</detailImageData>
+<listImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/53123411c2b9fda067eb5aa068cc205f.jpg</listImageData>
+<mainImageData idx="1">https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/53123411c2b9fda067eb5aa068cc205f.jpg</mainImageData>
+<goodsPrice>298000</goodsPrice>
+<fixedPrice>0</fixedPrice>
+<goodsDescription><![CDATA[<style>.nd{max-width:1000px;margin:0 auto;color:#191F28;background:#fff;line-height:1.7;font-family:inherit;word-break:keep-all;color-scheme:light only}
+.nd h2{font-size:26px;line-height:1.35;margin:28px 0 12px}.nd h3{font-size:21px;margin:0 0 14px}.nd p{font-size:16px;color:#333D4B;margin:0 0 10px}
+.nd section{padding:30px 20px;border-top:1px solid #E3E6EB}.nd table{border-collapse:collapse;width:100%}.nd th,.nd td{padding:10px 12px;border-bottom:1px solid #E3E6EB;font-size:15px;text-align:left;vertical-align:top}
+.nd th{background:#F7F8FA;font-weight:700}.nd .on{background:#F2F6FF;font-weight:700}.nd .sc{overflow-x:auto}.nd .gd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}.nd .gd b{display:block;font-size:16px}
+.nd .gd p,.nd .nt{font-size:15px;color:#4E5968}.nd img{display:block;width:100%;margin:0 auto}.nd img.ph{max-width:720px}.nd details{border-bottom:1px solid #E3E6EB;padding:12px 0}.nd summary{cursor:pointer;font-weight:700;font-size:16px}.nd details p{margin:8px 0 0}
+.nd ol{margin:0;padding-left:22px}.nd li{font-size:16px;margin:0 0 10px;color:#333D4B}
+@media(max-width:480px){.nd h2{font-size:22px}.nd h3{font-size:19px}.nd .gd{grid-template-columns:1fr}.nd section{padding:24px 14px}.nd th,.nd td{font-size:14px;padding:8px}}</style>
+<div class="nd">
+<img class="ph" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/53123411c2b9fda067eb5aa068cc205f.jpg" alt="고글 N3 (DJI Goggles N3) 앞모습" loading="lazy"><img class="ph" src="https://ecimg.cafe24img.com/pg724b63244550007/dronebox2/web/upload/NNEditor/20261230/c3df618ae3c6f6062fa0c570b5eb20ae.jpg" alt="고글 N3 (DJI Goggles N3) 앞모습" loading="lazy">
+<section><h2>3.5인치 1080p · 시야각 54° · 안경 착용 가능</h2><p>O4 영상 전송을 쓰는 단일 화면 FPV 고글입니다. 렌즈 교체 없이 개인 안경을 쓴 채 착용합니다.</p><p>조종에는 RC Motion 3 또는 FPV 조종기 3가 필요합니다.</p></section>
+<section itemscope itemtype="https://schema.org/Article"><h3 itemprop="headline">고글 N3 (DJI Goggles N3) 사양</h3><div itemprop="articleBody"><div class="sc"><table><tr><th>화면</th><td>3.5인치 단일 화면 · 1920×1080 · 최대 60Hz</td></tr><tr><th>시야각</th><td>54°</td></tr><tr><th>영상 전송</th><td>O4</td></tr><tr><th>작동 시간</th><td>최대 2.7시간(25°C, Avata 2 연결, 화면 밝기 6)</td></tr><tr><th>안경</th><td>쓴 채 착용 가능 · 도수 조절 없음</td></tr><tr><th>리얼 뷰(바깥 보기)</th><td>지원하지 않음</td></tr><tr><th>무게</th><td>536g(배터리·헤드밴드 포함)</td></tr></table></div></div></section>
+<section><h3>구성품</h3><div class="sc"><table><tr><th>품목</th><th>수량</th></tr><tr><th>DJI Goggles N3</th><td>1</td></tr></table></div><p class="nt" style="margin-top:12px">드론과 모션 컨트롤러는 들어 있지 않습니다. RC Motion 3 또는 FPV 조종기 3가 따로 필요합니다.</p></section>
+<section><h3>추천 용도</h3><div class="gd"><div><b>안경 착용자</b><p>렌즈 추가 없이 착용합니다.</p></div><div><b>고글 단품 구매</b><p>보유 기체에 고글만 추가합니다.</p></div><div><b>자작 FPV 사용자</b><p>O4 Air Unit 시리즈와 연결합니다.</p></div><div><b>장시간 비행</b><p>최대 2.7시간 작동합니다.</p></div></div></section>
+<section><h3>호환 제품</h3><div class="sc"><table><tr><th>호환 제품</th><th class=on>사용</th></tr><tr><th>Avata 360</th><td class=on>가능</td></tr><tr><th>Avata 2</th><td class=on>가능</td></tr><tr><th>Neo 2 · Neo</th><td class=on>가능</td></tr><tr><th>O4 Air Unit · O4 Air Unit Pro · O4 Wide Air Unit</th><td class=on>가능</td></tr><tr><th>RC Motion 3 · FPV 조종기 3</th><td class=on>함께 사용</td></tr></table></div></section>
+<section itemscope itemtype="https://schema.org/HowTo"><h3 itemprop="name">구매 전 확인 순서</h3><ol><li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">1단계</b> <span itemprop="text">호환 표에서 가지고 계신 드론을 찾습니다.</span></li><li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">2단계</b> <span itemprop="text">따로 준비할 것을 확인합니다. 드론과 모션 컨트롤러는 들어 있지 않습니다. RC Motion 3 또는 FPV 조종기 3가 따로 필요합니다.</span></li><li itemprop="step" itemscope itemtype="https://schema.org/HowToStep"><b itemprop="name">3단계</b> <span itemprop="text">받은 뒤 드론과 연결하고 펌웨어를 최신으로 맞춥니다.</span></li></ol></section>
+<section itemscope itemtype="https://schema.org/FAQPage"><h3>자주 묻는 질문</h3><details open itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><summary itemprop="name">리얼 뷰를 지원하나요?</summary><div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">지원하지 않습니다. 보조자와 함께 비행하세요.</p></div></details><details open itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><summary itemprop="name">호환 조종기는?</summary><div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">RC Motion 3와 FPV 조종기 3입니다.</p></div></details><details open itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><summary itemprop="name">디옵터 조절이 되나요?</summary><div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">지원하지 않으며 안경을 쓴 채 사용합니다.</p></div></details><details open itemprop="mainEntity" itemscope itemtype="https://schema.org/Question"><summary itemprop="name">무게는?</summary><div itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer"><p itemprop="text">배터리와 헤드밴드를 포함해 536g입니다.</p></div></details></section>
+</div>
+]]></goodsDescription>
+<goodsDescriptionSameFl>y</goodsDescriptionSameFl>
+<goodsSearchWord><![CDATA[고글 N3, DJI 고글 N3, DJI고글N3, DJI Goggles N3, 드론 고글, FPV 고글, 아바타2 고글 N3, 네오2 고글 N3, 안경 착용 고글, 고글N3, DJI고글, FPV고글, 드론고글, FPV 드론, 아바타2 고글, 네오2 고글, 아바타360 고글]]></goodsSearchWord>
+<seoTagTitle><![CDATA[DJI Goggles N3 FPV 드론 고글 (아바타2, 아바타360, 네오2 호환) | 드론박스]]></seoTagTitle>
+<seoTagDescription><![CDATA[DJI Goggles N3 단품. 3.5인치 1080p 화면, 시야각 54°, O4 영상 전송, 536g, 최대 2.7시간 작동, 안경 착용 가능. Avata 2, Avata 360, Neo 2 호환. DJI 정품만 판매하는 드론박스에서 확인하세요.]]></seoTagDescription>
+<seoTagKeyword><![CDATA[DJI Goggles N3, 고글 N3, DJI 고글, FPV 고글, 드론 고글, 아바타2 고글, 네오2 고글, 아바타360 고글, 드론박스]]></seoTagKeyword>
+<seoTagAuthor><![CDATA[드론박스]]></seoTagAuthor>
+<seoTagFl><![CDATA[y]]></seoTagFl>
+<naverTag><![CDATA[고글N3|DJI고글|FPV고글|드론고글|FPV 드론|아바타2 고글|네오2 고글|아바타360 고글|고글 N3]]></naverTag>
+<naverFl><![CDATA[y]]></naverFl>
+<naverCategory><![CDATA[50006129]]></naverCategory>
+<naverAttribute><![CDATA[1920×1080^시야각 54°^O4 영상 전송^536g^최대 2.7시간^안경 착용 가능]]></naverAttribute>
+<naverBrandCertFl><![CDATA[n]]></naverBrandCertFl>
+<brandCd><![CDATA[001]]></brandCd>
+<goodsIconCd><![CDATA[icon0021]]></goodsIconCd>
+<makerNm><![CDATA[DJI]]></makerNm>
+<originNm><![CDATA[중국]]></originNm>
+<kcmarkInfo><![CDATA[{"0": {"kcmarkDt": "", "kcmarkFl": "n", "kcmarkNo": "", "kcmarkDivFl": ""}}]]></kcmarkInfo>
+<goodsMustInfoData idx="1"><stepData idx="1"><infoTitle>고시 분류</infoTitle><infoValue>소형전자(전자기기)</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="2"><stepData idx="1"><infoTitle>품명 및 모델명</infoTitle><infoValue>DJI Goggles N3 FPV 드론 고글 (아바타2, 아바타360, 네오2 호환)</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="3"><stepData idx="1"><infoTitle>KC 인증 필 유무</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="4"><stepData idx="1"><infoTitle>정격전압, 소비전력</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="5"><stepData idx="1"><infoTitle>출시년월</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="6"><stepData idx="1"><infoTitle>제조자(수입자)</infoTitle><infoValue>DJI</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="7"><stepData idx="1"><infoTitle>제조국</infoTitle><infoValue>중국</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="8"><stepData idx="1"><infoTitle>크기, 무게</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="9"><stepData idx="1"><infoTitle>주요 사양</infoTitle><infoValue>상세페이지 참조</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="10"><stepData idx="1"><infoTitle>품질보증기준</infoTitle><infoValue>제조사 품질보증 기준 및 소비자분쟁해결기준(공정거래위원회 고시)에 따름</infoValue></stepData></goodsMustInfoData>
+<goodsMustInfoData idx="11"><stepData idx="1"><infoTitle>A/S 책임자와 전화번호</infoTitle><infoValue>드론박스 0507-1337-7089</infoValue></stepData></goodsMustInfoData>
+</goods_data>
+</data>
